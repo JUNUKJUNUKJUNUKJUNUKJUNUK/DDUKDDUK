@@ -179,7 +179,7 @@ namespace TteokBangatgan.Phone
             {
                 var chip = UiFactory.Button(choices, "Chip", reply.label, 24, PhoneTheme.ScreenAlt, PhoneTheme.Accent, () =>
                 {
-                    thread.messages.Add(new ChatMessageData { from = "me", text = reply.text });
+                    shell.State.SendChatReply(thread, reply.text, Time.realtimeSinceStartupAsDouble);
                     _showLatest = true;
                     shell.PlaySound("Message");
                     shell.SaveProgress();

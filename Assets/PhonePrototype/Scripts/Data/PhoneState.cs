@@ -23,6 +23,24 @@ namespace TteokBangatgan.Phone
         public bool Notifications = true;
         public int VibrationToggles;   // 이스터에그용 진동 토글 횟수
 
+        readonly Queue<double> _soeunGoodbyeTimes = new Queue<double>(10);
+
+        /// <summary>실제 답장 전송을 기록한다. 시간은 일시정지와 무관한 단조 증가 시계를 사용한다.</summary>
+        public bool SendChatReply(ChatThreadData thread, string text, double sentAt)
+        {
+            thread.messages.Add(new ChatMessageData { from = "me", text = text });
+            if (thread.heroineId != "soeun" || text != "잘 보고 들어갈게") return false;
+
+            while (_soeunGoodbyeTimes.Count > 0 && sentAt - _soeunGoodbyeTimes.Peek() > 3.0)
+                _soeunGoodbyeTimes.Dequeue();
+            _soeunGoodbyeTimes.Enqueue(sentAt);
+            if (_soeunGoodbyeTimes.Count < 10) return false;
+
+            _soeunGoodbyeTimes.Clear();
+            thread.messages.Add(new ChatMessageData { from = "her", text = "닥쳐" });
+            return true;
+        }
+
         public List<StoryProgress> Stories = new List<StoryProgress>();
         public List<string> VisitedScenes { get; private set; } = new List<string>();
         public bool HasSave { get; private set; }
