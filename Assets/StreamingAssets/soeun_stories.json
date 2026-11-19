@@ -1,0 +1,7011 @@
+{
+  "stories": [
+    {
+      "id": "walk_weekday",
+      "activityId": "d_walk",
+      "title": "임소은 평일 산책 데이트 — 「오늘은 무슨 얘기 할까요」",
+      "nodes": [
+        {
+          "id": "d_walk_rev1_000",
+          "type": "stage",
+          "text": "공통 도입 떡집 앞",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_001",
+          "type": "stage",
+          "text": "배경: 떡집",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_002",
+          "type": "stage",
+          "text": "효과음: 정리하는 소리, 문 잠그는 소리",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_003",
+          "type": "narration",
+          "text": "가게 문을 잠그고 돌아서자, 문 옆에서 기다리던 소은이 휴대폰을 가방에 넣었다.",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_004",
+          "type": "stage",
+          "text": "소은: 작은 인사",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_005",
+          "type": "dialogue",
+          "text": "“끝났어요..?”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_006",
+          "type": "dialogue",
+          "text": "“응. 안에서 기다리지.”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_007",
+          "type": "dialogue",
+          "text": "“계속 집에 있었더니.. 밖에 좀 있고 싶어서요.”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_008",
+          "type": "dialogue",
+          "text": "“오늘도 집에만 있었어?”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_009",
+          "type": "dialogue",
+          "text": "“분리수거하러는 나왔어요.”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_010",
+          "type": "dialogue",
+          "text": "“그건 외출로 치기 좀 그렇지 않아?”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_011",
+          "type": "stage",
+          "text": "소은: 옅은 웃음",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_012",
+          "type": "dialogue",
+          "text": "“신발도 갈아 신었는데요..!”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_013",
+          "type": "dialogue",
+          "text": "“그럼 오늘 두 번째 외출이네. 공원까지 걸을까?”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_014",
+          "type": "dialogue",
+          "text": "“네. 좋아요.”",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_015",
+          "type": "stage",
+          "text": "짧은 암전 / 발소리",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_walk_rev1_016",
+          "type": "stage",
+          "text": "배경 전환: 공원",
+          "branch": "",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_017",
+          "type": "narration",
+          "text": "소은과 나란히 산책로에 들어섰다. 서두를 일이 없어 걸음도 자연스럽게 느려졌다.",
+          "branch": "",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_018",
+          "type": "stage",
+          "text": "소은: 기본 표정",
+          "branch": "",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_019",
+          "type": "dialogue",
+          "text": "“오늘 가게는 어땠어요?”",
+          "branch": "",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_020",
+          "type": "dialogue",
+          "text": "“무난했어. 마감 직전에 손님이 오셔서 조금 늦어졌고.”",
+          "branch": "",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_021",
+          "type": "dialogue",
+          "text": "“아.. 그래서 아직 정리하고 있었구나.”",
+          "branch": "",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_022",
+          "type": "dialogue",
+          "text": "“응. 너는?”",
+          "branch": "",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_023",
+          "type": "dialogue",
+          "text": "“저도.. 평소랑 비슷했어요.”",
+          "branch": "",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_024",
+          "type": "narration",
+          "text": "소은이 잠깐 생각하는 듯하더니, 내 쪽으로 고개를 돌렸다.",
+          "branch": "",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_025",
+          "type": "choice",
+          "text": "대화 주제 선택",
+          "branch": "",
+          "location": "공원",
+          "options": [
+            {
+              "branch": "①",
+              "text": "오늘 방송은 잘했어?"
+            },
+            {
+              "branch": "②",
+              "text": "네가 추천한 게임, 드디어 깼다."
+            },
+            {
+              "branch": "③",
+              "text": "오늘 하려던 일은 다 끝냈어?"
+            }
+          ]
+        },
+        {
+          "id": "d_walk_rev1_026",
+          "type": "stage",
+          "text": "산책 1 인사는 두 번",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_027",
+          "type": "stage",
+          "text": "배경: 공원",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_028",
+          "type": "dialogue",
+          "text": "“방송은.. 잘 끝났어요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_029",
+          "type": "dialogue",
+          "text": "“방송은?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_030",
+          "type": "stage",
+          "text": "소은: 조금 난처한 표정",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_031",
+          "type": "dialogue",
+          "text": "“시작할 때, 조금...”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_032",
+          "type": "dialogue",
+          "text": "“무슨 일 있었어?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_033",
+          "type": "narration",
+          "text": "소은이 가방끈을 고쳐 잡는다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_034",
+          "type": "dialogue",
+          "text": "“..마이크를 안 켰어요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_035",
+          "type": "dialogue",
+          "text": "“말하다가 알았어?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_036",
+          "type": "dialogue",
+          "text": "“한참 지나서요. 오늘 그릴 거 설명하느라 그림만 보고 있었거든요. 채팅에서 다들 손을 흔들길래...”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_037",
+          "type": "dialogue",
+          "text": "“인사하는 줄 알았구나.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_038",
+          "type": "dialogue",
+          "text": "“네.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_039",
+          "type": "dialogue",
+          "text": "“너도 흔들고?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_040",
+          "type": "narration",
+          "text": "소은이 나를 흘끗 본다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_041",
+          "type": "dialogue",
+          "text": "“...양손으로요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_042",
+          "type": "narration",
+          "text": "웃음이 나왔다. 소은은 앞을 보며 소매 끝을 만지작거렸다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_043",
+          "type": "dialogue",
+          "text": "“늦게 들어오신 분들이 인사하는 줄 알았어요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_044",
+          "type": "dialogue",
+          "text": "“그래도 반갑게 맞아줬네.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_045",
+          "type": "dialogue",
+          "text": "“네. 아주... 반갑게요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_046",
+          "type": "stage",
+          "text": "소은: 작게 웃는 표정",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_047",
+          "type": "dialogue",
+          "text": "“어떻게 알았는데?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_048",
+          "type": "dialogue",
+          "text": "“한 분이 ‘지금 그림만 보고 있어요’ 그러셔서요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_049",
+          "type": "dialogue",
+          "text": "“그제야?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_050",
+          "type": "dialogue",
+          "text": "“아뇨.. 처음엔 그림 열심히 봐주신다는 줄 알고—”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_051",
+          "type": "narration",
+          "text": "소은이 말을 멈춘다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_052",
+          "type": "dialogue",
+          "text": "“고맙다고 했어?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_053",
+          "type": "dialogue",
+          "text": "“...그걸 왜 맞혀요?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_054",
+          "type": "narration",
+          "text": "이번에는 소은도 웃음을 참지 못했다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_055",
+          "type": "dialogue",
+          "text": "“아.. 오빠한테 말하지 말걸.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_056",
+          "type": "dialogue",
+          "text": "“그래서 마이크 켜고 뭐라고 했어?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_057",
+          "type": "dialogue",
+          "text": "“‘방금 설명한 거 못 들으셨어요?’라고...”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_058",
+          "type": "dialogue",
+          "text": "“당연히 못 들었지.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_059",
+          "type": "dialogue",
+          "text": "“켜자마자 머리가 하얘져서요.. 나온 말이 그거였어요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_060",
+          "type": "narration",
+          "text": "잠깐 걷던 소은이 조심스럽게 말을 덧붙인다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_061",
+          "type": "dialogue",
+          "text": "“저, 평소엔 확인해요..!”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_062",
+          "type": "dialogue",
+          "text": "“응.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_063",
+          "type": "dialogue",
+          "text": "“방송 켜기 전에 마이크도 보고요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_064",
+          "type": "dialogue",
+          "text": "“알았어.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_065",
+          "type": "dialogue",
+          "text": "“오늘은... 켜 둔 줄 알고 그냥 넘겼어요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_066",
+          "type": "dialogue",
+          "text": "“소은아.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_067",
+          "type": "dialogue",
+          "text": "“네?”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_068",
+          "type": "dialogue",
+          "text": "“설명할수록 더 기억에 남는데.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_069",
+          "type": "stage",
+          "text": "소은: 눈이 조금 커졌다가 민망하게 웃는 표정",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_070",
+          "type": "dialogue",
+          "text": "“..그럼 이제 그만 말할래요.”",
+          "branch": "①",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_071",
+          "type": "narration",
+          "text": "소은이 앞을 보고 걸었다. 입가에는 아직 웃음이 남아 있었다.",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_072",
+          "type": "stage",
+          "text": "짧은 대사 공백 / 발소리",
+          "branch": "①",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_073",
+          "type": "stage",
+          "text": "암전 / 배경 전환: 걷는 골목",
+          "branch": "①",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_074",
+          "type": "dialogue",
+          "text": "“내일도 방송해?”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_075",
+          "type": "dialogue",
+          "text": "“네. 내일은 게임이요.”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_076",
+          "type": "dialogue",
+          "text": "“내일도 재밌게 하고. 마이크는 먼저 켜고.”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_077",
+          "type": "dialogue",
+          "text": "“켤 거예요..! 인사는 그다음에 하고요.”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_078",
+          "type": "dialogue",
+          "text": "“알았어. 잘 들어가.”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_079",
+          "type": "dialogue",
+          "text": "“..오빠도요.”",
+          "branch": "①",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_080",
+          "type": "narration",
+          "text": "갈림길에서 소은이 손을 들어 인사했다.",
+          "branch": "①",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_081",
+          "type": "stage",
+          "text": "소은 퇴장 / 산책 종료",
+          "branch": "①",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_082",
+          "type": "stage",
+          "text": "산책 2 그건 피하면 되는데",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_083",
+          "type": "stage",
+          "text": "배경: 공원",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_084",
+          "type": "dialogue",
+          "text": "“네가 추천한 게임, 드디어 깼어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_085",
+          "type": "stage",
+          "text": "소은: 눈이 또렷해지는 표정",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_086",
+          "type": "dialogue",
+          "text": "“라이트 소울 3요..?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_087",
+          "type": "dialogue",
+          "text": "“응. 80시간 걸렸어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_088",
+          "type": "dialogue",
+          "text": "“아, 구석구석 다 둘러봤구나!”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_089",
+          "type": "dialogue",
+          "text": "“아니. 깨는 것만 80시간.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_090",
+          "type": "narration",
+          "text": "소은이 잠깐 나를 본다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_091",
+          "type": "dialogue",
+          "text": "“...길을 많이 헤맸어요?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_092",
+          "type": "dialogue",
+          "text": "“그냥 많이 죽었어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_093",
+          "type": "dialogue",
+          "text": "“아...”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_094",
+          "type": "narration",
+          "text": "소은의 표정을 보니, 이해했다는 뜻의 ‘아’는 아닌 것 같았다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_095",
+          "type": "dialogue",
+          "text": "“너 지금 왜 그렇게 오래 걸렸나 생각하지?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_096",
+          "type": "dialogue",
+          "text": "“아뇨.. 처음이면 그럴 수 있죠.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_097",
+          "type": "dialogue",
+          "text": "“생각했네.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_098",
+          "type": "dialogue",
+          "text": "“조금은요...”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_099",
+          "type": "stage",
+          "text": "소은: 민망한 미소",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_100",
+          "type": "dialogue",
+          "text": "“넌 처음에 얼마나 걸렸는데?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_101",
+          "type": "dialogue",
+          "text": "“정확히는 기억 안 나는데.. 그렇게 오래는—”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_102",
+          "type": "narration",
+          "text": "소은이 말끝을 줄인다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_103",
+          "type": "dialogue",
+          "text": "“아, 시간이 중요한 건 아니니까요..!”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_104",
+          "type": "dialogue",
+          "text": "“위로하려고 애쓰지 않아도 돼.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_105",
+          "type": "dialogue",
+          "text": "“위로가 아니라요..! 어디서 어려웠는지 진짜 궁금해서요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_106",
+          "type": "dialogue",
+          "text": "“일단 맞으면 아프더라.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_107",
+          "type": "dialogue",
+          "text": "“그건 피하면—”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_108",
+          "type": "narration",
+          "text": "소은이 입을 다문다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_109",
+          "type": "narration",
+          "text": "나는 소은을 바라본다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_110",
+          "type": "dialogue",
+          "text": "“...아. 방금 말은 취소할게요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_111",
+          "type": "dialogue",
+          "text": "“….”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_112",
+          "type": "stage",
+          "text": "소은: 웃음을 참는 표정",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_113",
+          "type": "dialogue",
+          "text": "“그러니까, 공격하기 전에 움직임이 보이잖아요. 그걸 보고 피하면 돼요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_114",
+          "type": "dialogue",
+          "text": "“봤는데 맞았어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_115",
+          "type": "dialogue",
+          "text": "“구르기를.. 너무 빨리 눌렀나?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_116",
+          "type": "dialogue",
+          "text": "“늦게도 해봤어. 늦게 맞았어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_117",
+          "type": "narration",
+          "text": "소은이 결국 웃었다. 고개를 조금 숙인 채 웃다가, 다시 나를 올려다봤다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_118",
+          "type": "dialogue",
+          "text": "“아, 잠깐만요.. 왜 그렇게 말해요..!”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_119",
+          "type": "dialogue",
+          "text": "“너 지금 방송하는 것 같아.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_120",
+          "type": "dialogue",
+          "text": "“방송에선 이렇게 말 안 해요..!”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_121",
+          "type": "dialogue",
+          "text": "“나한테는 해도 되고?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_122",
+          "type": "narration",
+          "text": "소은이 잠깐 망설인다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_123",
+          "type": "dialogue",
+          "text": "“오빠니까.. 이 정도는 말해도 될 것 같아서요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_124",
+          "type": "dialogue",
+          "text": "“화는 안 나. 자존심은 좀 상하고.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_125",
+          "type": "stage",
+          "text": "소은: 장난기 있는 작은 웃음",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_126",
+          "type": "dialogue",
+          "text": "“그래도 끝까지 깼잖아요..! 마지막 잡았을 땐 어땠어요?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_127",
+          "type": "dialogue",
+          "text": "“진짜 끝난 건가 싶어서 한동안 그냥 화면만 봤어.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_128",
+          "type": "dialogue",
+          "text": "“그거요..! 그래서 오빠도 해 봤으면 했어요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_129",
+          "type": "dialogue",
+          "text": "“힘들긴 했는데, 왜 추천했는지는 알겠더라.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_130",
+          "type": "narration",
+          "text": "소은이 웃으며 몇 걸음 앞을 봤다. 게임 이야기를 하는 동안에는 가방끈을 만지던 손도 가만히 내려와 있었다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_131",
+          "type": "dialogue",
+          "text": "“다음에 하는 거 한 번 보여줘요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_132",
+          "type": "dialogue",
+          "text": "“답답해서 네가 대신 깨려는 거 아냐?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_133",
+          "type": "dialogue",
+          "text": "“안 뺏어요!”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_134",
+          "type": "dialogue",
+          "text": "“진짜?”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_135",
+          "type": "dialogue",
+          "text": "“네. 말로만 할게요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_136",
+          "type": "narration",
+          "text": "잠깐 뒤 소은이 덧붙인다.",
+          "branch": "②",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_137",
+          "type": "dialogue",
+          "text": "“대신.. 말이 좀 많아질 수는 있어요.”",
+          "branch": "②",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_138",
+          "type": "stage",
+          "text": "암전 / 배경 전환: 걷는 골목",
+          "branch": "②",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_139",
+          "type": "dialogue",
+          "text": "“오늘 자기 전에 잠깐 다시 켜볼까.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_140",
+          "type": "narration",
+          "text": "소은이 바로 나를 본다.",
+          "branch": "②",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_141",
+          "type": "dialogue",
+          "text": "“아까 어렵다면서요.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_142",
+          "type": "dialogue",
+          "text": "“계속 맞았다는 말이 좀 남아서.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_143",
+          "type": "dialogue",
+          "text": "“아.. 그런 뜻으로 한 말은 아니었는데.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_144",
+          "type": "dialogue",
+          "text": "“알아. 끝은 봤으니까, 이번엔 좀 덜 맞아보려고.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_145",
+          "type": "stage",
+          "text": "소은: 작은 미소",
+          "branch": "②",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_146",
+          "type": "dialogue",
+          "text": "“막히면 물어봐요.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_147",
+          "type": "dialogue",
+          "text": "“또 피하면 된다고 하는 거 아니지?”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_148",
+          "type": "dialogue",
+          "text": "“..어디로 피하는지도 말해줄게요.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_149",
+          "type": "dialogue",
+          "text": "“그럼 도움이 되겠다.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_150",
+          "type": "narration",
+          "text": "소은은 갈림길에서도 잠깐 무언가 더 설명하려는 표정을 지었다가, 입을 다물었다.",
+          "branch": "②",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_151",
+          "type": "dialogue",
+          "text": "“해보고 연락해요. 어디가 어려웠는지도요.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_152",
+          "type": "dialogue",
+          "text": "“응. 들어가.”",
+          "branch": "②",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_153",
+          "type": "stage",
+          "text": "소은 퇴장 / 산책 종료",
+          "branch": "②",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_154",
+          "type": "stage",
+          "text": "산책 3 방송 말고도 할 일",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_155",
+          "type": "stage",
+          "text": "배경: 공원",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_156",
+          "type": "dialogue",
+          "text": "“오늘 하려던 일은 다 끝냈어?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_157",
+          "type": "dialogue",
+          "text": "“급한 건요...”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_158",
+          "type": "dialogue",
+          "text": "“그림?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_159",
+          "type": "dialogue",
+          "text": "“아뇨. 메일 답장이요. 그림 그릴 시간은 별로 없었어요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_160",
+          "type": "dialogue",
+          "text": "“연락이 많이 왔어?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_161",
+          "type": "dialogue",
+          "text": "“막 많은 건 아닌데.. 하나씩 확인하다 보면 시간이 걸려요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_162",
+          "type": "narration",
+          "text": "소은이 소매 끝을 손가락으로 펴며 말을 이었다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_163",
+          "type": "dialogue",
+          "text": "“일정 잡고, 보낼 거 보내고. 썸네일 만들고, 영상 어디 자를지도 보고...”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_164",
+          "type": "dialogue",
+          "text": "“그것도 다 네가 해?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_165",
+          "type": "dialogue",
+          "text": "“네. 혼자 하니까요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_166",
+          "type": "dialogue",
+          "text": "“방송만 하는 게 아니구나.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_167",
+          "type": "stage",
+          "text": "소은: 작은 웃음",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_168",
+          "type": "dialogue",
+          "text": "“방송 켜고 그림 그릴 땐, 그래도 한 게 보이거든요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_169",
+          "type": "dialogue",
+          "text": "“그림이 남으니까?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_170",
+          "type": "dialogue",
+          "text": "“네. 오늘 여기까지 그렸구나, 하고요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_171",
+          "type": "narration",
+          "text": "소은이 잠깐 말을 고른다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_172",
+          "type": "dialogue",
+          "text": "“그런데 메일 답하고 일정만 고치다 보면... 하루는 다 갔는데, 그림은 그대로예요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_173",
+          "type": "dialogue",
+          "text": "“하루 종일 일은 했는데.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_174",
+          "type": "dialogue",
+          "text": "“네.. 한 게 없는 건 아닌데, 보여줄 게 없으니까.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_175",
+          "type": "narration",
+          "text": "나는 가게에서 있었던 일을 떠올렸다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_176",
+          "type": "dialogue",
+          "text": "“나도 재료 주문하고 장부 맞추다 보면 그래. 떡은 하나도 안 만들었는데 벌써 시간이 지나 있어.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_177",
+          "type": "narration",
+          "text": "소은이 고개를 든다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_178",
+          "type": "dialogue",
+          "text": "“맞아요..! 딱 그거예요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_179",
+          "type": "dialogue",
+          "text": "“안 하면 다음 날 난리 나고.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_180",
+          "type": "dialogue",
+          "text": "“네. 그렇다고 몰아서 할 수도 없고.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_181",
+          "type": "narration",
+          "text": "소은은 조금 편해진 목소리로 말을 이었다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_182",
+          "type": "dialogue",
+          "text": "“오늘도 그림 방송한다고 했는데, 준비가 늦어져서 시작 시간을 미뤘어요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_183",
+          "type": "dialogue",
+          "text": "“많이?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_184",
+          "type": "dialogue",
+          "text": "“삼십 분이요. 다들 괜찮다고 해줬는데.. 제가 먼저 약속한 거니까.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_185",
+          "type": "dialogue",
+          "text": "“기다리는 사람이 있으니까 신경 쓰이겠다.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_186",
+          "type": "dialogue",
+          "text": "“네.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_187",
+          "type": "narration",
+          "text": "잠시 나뭇잎 소리만 들린다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_188",
+          "type": "dialogue",
+          "text": "“늦어진다고 공지하는 것도 저예요. 준비도 아직 안 끝났는데...”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_189",
+          "type": "narration",
+          "text": "소은이 민망한 듯 웃는다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_190",
+          "type": "dialogue",
+          "text": "“오늘은 그게.. 조금 싫었어요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_191",
+          "type": "dialogue",
+          "text": "“늦어져서 바쁜데 늦는다는 말도 직접 해야 하네.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_192",
+          "type": "dialogue",
+          "text": "“네. 글도 몇 번씩 고쳐요. 너무 변명처럼 보이나 싶어서.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_193",
+          "type": "dialogue",
+          "text": "“결국 뭐라고 썼어?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_194",
+          "type": "dialogue",
+          "text": "“준비 때문에 삼십 분 늦게 시작한다고요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_195",
+          "type": "dialogue",
+          "text": "“그 한 줄도 혼자 보면 계속 고치게 되나 보다.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_196",
+          "type": "dialogue",
+          "text": "“...네.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_197",
+          "type": "stage",
+          "text": "소은: 난처한 미소",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_198",
+          "type": "dialogue",
+          "text": "“그냥 바로 올렸으면 좀 덜 늦었을 텐데요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_199",
+          "type": "dialogue",
+          "text": "“신경 쓰일 만하지. 혼자 결정하고 혼자 말해야 하니까.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_200",
+          "type": "narration",
+          "text": "소은이 나를 잠깐 본다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_201",
+          "type": "dialogue",
+          "text": "“그래서 가끔은.. 옆에 누구 있으면 물어보고 싶어요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_202",
+          "type": "dialogue",
+          "text": "“이렇게 써도 되냐고?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_203",
+          "type": "dialogue",
+          "text": "“네. 혼자 보고 있으면, 괜찮던 말도 자꾸 이상해 보여서요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_204",
+          "type": "narration",
+          "text": "몇 걸음 걷다가 내가 말을 꺼낸다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_205",
+          "type": "dialogue",
+          "text": "“그런 거면 다음에 나한테 보여줘.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_206",
+          "type": "dialogue",
+          "text": "“오빠도 바쁘잖아요...”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_207",
+          "type": "dialogue",
+          "text": "“바쁘면 바로는 못 보고. 내가 모르는 건 모른다고 할 거고.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_208",
+          "type": "dialogue",
+          "text": "“그냥 읽었을 때 어떤지만 봐줘도 돼요. 이상한 말은 없는지.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_209",
+          "type": "dialogue",
+          "text": "“그 정도는 할 수 있지.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_210",
+          "type": "narration",
+          "text": "소은이 작게 고개를 끄덕였다. 바로 휴대폰을 꺼내지는 않았다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_211",
+          "type": "dialogue",
+          "text": "“그럼 다음엔.. 혼자 붙잡고 있지 말고, 한 번 보내 볼게요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_212",
+          "type": "dialogue",
+          "text": "“응.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_213",
+          "type": "stage",
+          "text": "소은: 작은 미소",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_214",
+          "type": "dialogue",
+          "text": "“고마워요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_215",
+          "type": "narration",
+          "text": "잠시 뒤 소은이 내 쪽으로 고개를 돌린다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_216",
+          "type": "dialogue",
+          "text": "“오빠도 가게에 붙일 글 있으면 보여줘요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_217",
+          "type": "dialogue",
+          "text": "“글씨 예쁘게 써달라고?”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_218",
+          "type": "dialogue",
+          "text": "“아뇨. 읽었을 때 어떤지요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_219",
+          "type": "dialogue",
+          "text": "“아.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_220",
+          "type": "dialogue",
+          "text": "“그림까지는.. 별도예요.”",
+          "branch": "③",
+          "location": "공원",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_221",
+          "type": "narration",
+          "text": "소은이 조심스럽게 내 반응을 살핀다. 내가 웃자 소은도 따라 웃는다.",
+          "branch": "③",
+          "location": "공원"
+        },
+        {
+          "id": "d_walk_rev1_222",
+          "type": "stage",
+          "text": "암전 / 배경 전환: 걷는 골목",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_223",
+          "type": "narration",
+          "text": "공원을 나와 집 쪽으로 걸었다. 소은은 아까보다 편하게 주변을 둘러보고 있었다.",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_224",
+          "type": "dialogue",
+          "text": "“가면 뭐 더 해야 해?”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_225",
+          "type": "dialogue",
+          "text": "“내일 할 거 순서만 적어 두려고요.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_226",
+          "type": "dialogue",
+          "text": "“오늘 못 그린 건?”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_227",
+          "type": "dialogue",
+          "text": "“내일 그려야죠. 지금 시작하면 또 늦게 잘 것 같아서요.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_228",
+          "type": "dialogue",
+          "text": "“응. 오늘은 쉬어.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_229",
+          "type": "narration",
+          "text": "갈림길에서 소은이 멈춘다.",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_230",
+          "type": "dialogue",
+          "text": "“오늘 이런 얘기할 생각은 없었는데...”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_231",
+          "type": "dialogue",
+          "text": "“해도 돼.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_232",
+          "type": "dialogue",
+          "text": "“네.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_233",
+          "type": "narration",
+          "text": "소은은 바로 돌아서지 않고 가방끈을 한 번 고쳐 잡았다.",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_234",
+          "type": "dialogue",
+          "text": "“다음엔.. 그림 잘됐다는 얘기였으면 좋겠어요.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_235",
+          "type": "dialogue",
+          "text": "“그럼 완성하면 나도 보여줘.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_236",
+          "type": "stage",
+          "text": "소은: 옅은 웃음",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_237",
+          "type": "dialogue",
+          "text": "“네. 올리면 오빠한테도 보내줄게요.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_238",
+          "type": "dialogue",
+          "text": "“그림은 별도라며.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_walk_rev1_239",
+          "type": "dialogue",
+          "text": "“보여주는 건 괜찮아요..! 그려 달라는 건 아니잖아요.”",
+          "branch": "③",
+          "location": "걷는 골목",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_walk_rev1_240",
+          "type": "narration",
+          "text": "소은이 작게 웃으며 손을 들어 인사했다.",
+          "branch": "③",
+          "location": "걷는 골목"
+        },
+        {
+          "id": "d_walk_rev1_241",
+          "type": "stage",
+          "text": "소은 퇴장 / 산책 종료",
+          "branch": "③",
+          "location": "걷는 골목"
+        }
+      ],
+      "music": "Walk",
+      "revision": 1,
+      "legacyCursors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242
+      ]
+    },
+    {
+      "id": "movie_weekday",
+      "activityId": "d_movie",
+      "title": "임소은 평일 영화 데이트 — 「같이 볼래?」",
+      "nodes": [
+        {
+          "id": "d_movie_rev1_000",
+          "type": "stage",
+          "text": "공통 도입 영업이 끝난 떡집",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_001",
+          "type": "stage",
+          "text": "배경: 떡집",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_002",
+          "type": "stage",
+          "text": "효과음: 정리하는 소리",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_003",
+          "type": "narration",
+          "text": "마지막으로 카운터를 닦고 앞치마를 벗었다.\n아직 집으로 돌아가기에는 조금 이른 시간이었다.",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_004",
+          "type": "stage",
+          "text": "휴대폰 화면 표시 / 대화 상대: 임소은",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_005",
+          "type": "dialogue",
+          "text": "「오늘 일 끝났어?」",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_006",
+          "type": "narration",
+          "text": "잠깐 뒤 읽음 표시가 뜬다.",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_007",
+          "type": "dialogue",
+          "text": "「네. 방금 끝났어요」\n「오빠도 끝났어요?」",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_008",
+          "type": "dialogue",
+          "text": "「응. 시간 있으면 영화 볼래?」",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_009",
+          "type": "stage",
+          "text": "짧은 간격",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_010",
+          "type": "dialogue",
+          "text": "「영화요..?」\n「네. 좋아요!」",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_011",
+          "type": "narration",
+          "text": "뒤이어 메시지가 하나 더 온다.",
+          "branch": "",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_012",
+          "type": "dialogue",
+          "text": "「뭐 볼까요?」",
+          "branch": "",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_013",
+          "type": "narration",
+          "text": "예매 화면을 열었다. 저녁에 볼 수 있는 영화가 몇 편 남아 있었다.",
+          "branch": "",
+          "location": "떡집"
+        },
+        {
+          "id": "d_movie_rev1_014",
+          "type": "choice",
+          "text": "휴대폰 화면 — 장르 선택",
+          "branch": "",
+          "location": "떡집",
+          "options": [
+            {
+              "branch": "①",
+              "text": "애니메이션"
+            },
+            {
+              "branch": "②",
+              "text": "로맨스"
+            },
+            {
+              "branch": "③",
+              "text": "공포"
+            }
+          ]
+        },
+        {
+          "id": "d_movie_rev1_015",
+          "type": "stage",
+          "text": "영화 1 애니메이션",
+          "branch": "①",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_016",
+          "type": "narration",
+          "text": "애니메이션 선택 후 이어지는 대화",
+          "branch": "①",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_017",
+          "type": "dialogue",
+          "text": "「네가 전에 얘기한 애니 극장판 걸려 있네. 이거 볼까?」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_018",
+          "type": "stage",
+          "text": "곧바로 읽음 표시",
+          "branch": "①",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_019",
+          "type": "dialogue",
+          "text": "「그거 아직 해요?!」\n「어느 영화관이에요?」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_020",
+          "type": "dialogue",
+          "text": "「역 앞. 일곱 시 거 있네.」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_021",
+          "type": "dialogue",
+          "text": "「저 그거 진짜 보고 싶었어요..!」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_022",
+          "type": "dialogue",
+          "text": "「잠깐만요. 시간부터 볼게요」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_023",
+          "type": "narration",
+          "text": "짧은 간격 뒤 메시지가 연달아 도착한다.",
+          "branch": "①",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_024",
+          "type": "dialogue",
+          "text": "「네 돼요!」\n「저 먼저 가 있을까요?」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_025",
+          "type": "dialogue",
+          "text": "「천천히 나와. 아직 시간 많아.」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_026",
+          "type": "narration",
+          "text": "잠시 뒤, 메시지가 하나 더 도착한다.",
+          "branch": "①",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_027",
+          "type": "dialogue",
+          "text": "「아, 오빠 TV판 안 봤죠?」\n「이번 건 따로 봐도 괜찮아요!」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_028",
+          "type": "dialogue",
+          "text": "「그럼 이걸로 예매한다.」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_029",
+          "type": "dialogue",
+          "text": "「네!」",
+          "branch": "①",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_030",
+          "type": "stage",
+          "text": "휴대폰 화면 닫힘 / 암전",
+          "branch": "①",
+          "location": "떡집"
+        },
+        {
+          "id": "d_movie_rev1_031",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_032",
+          "type": "stage",
+          "text": "영화관 로비 평소보다 빠른 말",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_033",
+          "type": "stage",
+          "text": "소은: 기대하는 표정",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_034",
+          "type": "narration",
+          "text": "소은은 영화 포스터 앞에 서 있었다.\n나를 발견하자 한 걸음 다가왔다가, 다시 포스터 쪽을 돌아봤다.",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_035",
+          "type": "dialogue",
+          "text": "“오빠, 저거예요..!”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_036",
+          "type": "dialogue",
+          "text": "“알아. 내가 예매했잖아.”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_037",
+          "type": "dialogue",
+          "text": "“아.. 그렇죠. 오빠가 예매했지.”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_038",
+          "type": "stage",
+          "text": "소은: 조금 민망한 웃음",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_039",
+          "type": "dialogue",
+          "text": "“그렇게 보고 싶었어?”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_040",
+          "type": "dialogue",
+          "text": "“네! 개봉했을 때부터요. 시간 맞춰서 와야지 하다가 계속 못 와서...”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_041",
+          "type": "dialogue",
+          "text": "“나 아무것도 모르는데, 조금만 알려줘.”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_042",
+          "type": "narration",
+          "text": "소은의 눈이 또렷해진다.",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_043",
+          "type": "dialogue",
+          "text": "“가운데 있는 애가 주인공이고요. 옆에 있는 애랑 처음엔 엄청 싸웠는데, 사실 둘이—”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_044",
+          "type": "narration",
+          "text": "소은이 말을 잇다가 급하게 멈춘다. 포스터를 가리키던 손도 그대로 선다.",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_045",
+          "type": "dialogue",
+          "text": "“왜?”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_046",
+          "type": "dialogue",
+          "text": "“아, 안 돼요. 이건 모르고 봐야 재밌는데..!”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_047",
+          "type": "dialogue",
+          "text": "“벌써 설명 끝이야?”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_048",
+          "type": "dialogue",
+          "text": "“더 말하면 제가 다 스포할 것 같아서요...”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_049",
+          "type": "narration",
+          "text": "소은이 포스터를 한 번 더 보고 덧붙인다.",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_050",
+          "type": "dialogue",
+          "text": "“끝나고 물어봐요. 그땐 다 말해줄 수 있어요!”",
+          "branch": "①",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_051",
+          "type": "stage",
+          "text": "배경 전환: 상영관",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_052",
+          "type": "stage",
+          "text": "상영관 옆자리의 웃음",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_053",
+          "type": "stage",
+          "text": "환경음: 상영 전 안내",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_054",
+          "type": "stage",
+          "text": "소은: 기본 표정",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_055",
+          "type": "narration",
+          "text": "소은은 백팩을 무릎 위에 올려놓았다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_056",
+          "type": "narration",
+          "text": "화면이 어두워지자 자세를 조금 바로 했다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_057",
+          "type": "stage",
+          "text": "영화 시작 / 화면에 부드러운 색 변화",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_058",
+          "type": "narration",
+          "text": "소은이 좋아한다던 캐릭터가 등장했다.\n대사 한마디에 객석 여기저기서 웃음이 터졌다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_059",
+          "type": "narration",
+          "text": "소은도 작게 웃었다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_060",
+          "type": "narration",
+          "text": "무슨 뜻인지 몰라 옆을 보자, 소은이 내 쪽으로 몸을 조금 기울였다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_061",
+          "type": "dialogue",
+          "text": "“아까 자기가 했던 말이요.”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "소은 · 아주 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_062",
+          "type": "dialogue",
+          "text": "“아.”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "주인공 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_063",
+          "type": "narration",
+          "text": "소은은 더 설명하지 않고 화면을 가리키듯 눈짓했다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_064",
+          "type": "narration",
+          "text": "조금 뒤, 그 대사가 다른 방식으로 돌아왔다.\n이번에는 나도 웃었다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_065",
+          "type": "stage",
+          "text": "소은: 작은 미소",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_066",
+          "type": "narration",
+          "text": "소은이 내 쪽을 잠깐 봤다.\n눈이 마주치자 곧바로 화면으로 돌아갔지만, 입가에는 웃음이 남아 있었다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_067",
+          "type": "stage",
+          "text": "짧은 암전 / 관람 시간 경과",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_068",
+          "type": "narration",
+          "text": "영화가 끝나고도 소은은 바로 일어나지 않았다.\n엔딩 크레딧을 따라가던 시선이 어느 순간 내 쪽으로 옮겨왔다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_069",
+          "type": "dialogue",
+          "text": "“..어땠어요?”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "소은 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_070",
+          "type": "dialogue",
+          "text": "“재밌었어.”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_071",
+          "type": "dialogue",
+          "text": "“진짜요..?”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_072",
+          "type": "dialogue",
+          "text": "“응. 중간에 둘이 싸우는 장면 좋던데.”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_073",
+          "type": "narration",
+          "text": "소은이 반갑게 입을 열었다가, 아직 조용한 상영관인 것을 의식하고 목소리를 낮췄다.",
+          "branch": "①",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_074",
+          "type": "dialogue",
+          "text": "“저도요..! 나가서 얘기해요.”",
+          "branch": "①",
+          "location": "상영관",
+          "speaker": "소은 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_075",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "①",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_076",
+          "type": "stage",
+          "text": "로비 같이 좋아하게 된 것",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_077",
+          "type": "dialogue",
+          "text": "“그 장면에서 먼저 돌아서는 애 있잖아요. 화나서 가는 것처럼 보이는데, 사실은...”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_078",
+          "type": "dialogue",
+          "text": "“울 것 같아서?”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_079",
+          "type": "narration",
+          "text": "소은이 나를 본다.",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_080",
+          "type": "dialogue",
+          "text": "“맞아요..! 오빠도 봤어요?”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_081",
+          "type": "dialogue",
+          "text": "“응. 얼굴이 잠깐 나오더라.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_082",
+          "type": "dialogue",
+          "text": "“그 뒤에 손만 잠깐 나오는 것도요?”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_083",
+          "type": "dialogue",
+          "text": "“그건 못 봤는데.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_084",
+          "type": "dialogue",
+          "text": "“거기서 옷을 꽉 잡고 있어요. 얼굴은 안 보여주고 손만. 그래서 더...”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_085",
+          "type": "narration",
+          "text": "소은은 손으로 자기 소매를 잡아 보였다. 설명하는 동안에는 망설임이 없었다.",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_086",
+          "type": "dialogue",
+          "text": "“너 진짜 좋아하는구나.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_087",
+          "type": "narration",
+          "text": "소은의 손이 멈췄다.",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_088",
+          "type": "dialogue",
+          "text": "“아.. 저, 너무 혼자 말했죠.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_089",
+          "type": "dialogue",
+          "text": "“아니. 놓친 거 알려줘서 좋은데.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_090",
+          "type": "narration",
+          "text": "소은이 내 표정을 살피더니, 천천히 손을 내렸다.",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_091",
+          "type": "dialogue",
+          "text": "“오빠가 중간에 웃어서.. 다행이었어요.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_092",
+          "type": "dialogue",
+          "text": "“내가 재미없어할까 봐?”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_093",
+          "type": "dialogue",
+          "text": "“조금요. 제가 좋아한다고 같이 봤는데, 재미없으면...”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_094",
+          "type": "dialogue",
+          "text": "“다음 편 나와도 보겠는데.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_095",
+          "type": "stage",
+          "text": "소은: 눈이 조금 커지는 표정",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_096",
+          "type": "dialogue",
+          "text": "“그러면 TV판도 봐야 해요..!”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_097",
+          "type": "dialogue",
+          "text": "“숙제 생겼네.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_098",
+          "type": "dialogue",
+          "text": "“많지는—”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_099",
+          "type": "narration",
+          "text": "소은이 분량을 가늠하듯 손가락을 움직이다가 멈춘다.",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_100",
+          "type": "dialogue",
+          "text": "“...아, 좀 많아요.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_101",
+          "type": "dialogue",
+          "text": "“천천히 볼게.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_102",
+          "type": "stage",
+          "text": "소은: 편안한 웃음",
+          "branch": "①",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_103",
+          "type": "dialogue",
+          "text": "“네! 어디까지 봤는지 알려줘요.”",
+          "branch": "①",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_104",
+          "type": "narration",
+          "text": "소은은 출구 쪽으로 걷다가 포스터를 한 번 돌아봤다.\n그러고는 이번에는 내 쪽을 보며 웃었다.",
+          "branch": "①",
+          "location": "로비",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_105",
+          "type": "stage",
+          "text": "암전 / 영화 데이트 종료",
+          "branch": "①",
+          "location": "로비",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_106",
+          "type": "stage",
+          "text": "영화 2 로맨스",
+          "branch": "②",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_107",
+          "type": "stage",
+          "text": "휴대폰 약속",
+          "branch": "②",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_108",
+          "type": "dialogue",
+          "text": "「로맨스 영화는 어때? 이거 재밌을 것 같은데」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_109",
+          "type": "stage",
+          "text": "잠깐 뒤 읽음 표시",
+          "branch": "②",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_110",
+          "type": "dialogue",
+          "text": "「로맨스요..?」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_111",
+          "type": "dialogue",
+          "text": "「응. 싫으면 다른 거 봐도 되고.」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_112",
+          "type": "dialogue",
+          "text": "「아뇨. 싫은 건 아니에요」\n「오빠도 이런 거 봐요?」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_113",
+          "type": "dialogue",
+          "text": "「가끔. 오늘은 이거 같이 보고 싶어서.」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_114",
+          "type": "stage",
+          "text": "짧은 간격",
+          "branch": "②",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_115",
+          "type": "dialogue",
+          "text": "「네.. 좋아요」\n「몇 시에 만날까요?」",
+          "branch": "②",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_116",
+          "type": "stage",
+          "text": "휴대폰 화면 닫힘 / 암전",
+          "branch": "②",
+          "location": "떡집"
+        },
+        {
+          "id": "d_movie_rev1_117",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_118",
+          "type": "stage",
+          "text": "영화관 로비 영화 선택이 신경 쓰이는 날",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_119",
+          "type": "stage",
+          "text": "소은: 기본 표정",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_120",
+          "type": "narration",
+          "text": "소은은 포스터의 줄거리를 읽고 있었다.\n가까이 다가가자 나를 보고 가볍게 인사했다.",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_121",
+          "type": "dialogue",
+          "text": "“기다렸어?”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_122",
+          "type": "dialogue",
+          "text": "“아뇨. 저도 방금 왔어요.”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_123",
+          "type": "dialogue",
+          "text": "“줄거리 보고 있었어?”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_124",
+          "type": "dialogue",
+          "text": "“네. 둘이 오래 알고 지낸 사이래요.”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_125",
+          "type": "dialogue",
+          "text": "“그러네.”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_126",
+          "type": "dialogue",
+          "text": "“..재밌을 것 같아요.”",
+          "branch": "②",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_127",
+          "type": "narration",
+          "text": "소은은 더 말하지 않고 표를 확인하는 내 손 쪽으로 시선을 내렸다.",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_128",
+          "type": "stage",
+          "text": "배경 전환: 상영관",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_129",
+          "type": "stage",
+          "text": "상영관 의식한 순간부터",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_130",
+          "type": "stage",
+          "text": "영화 시작",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_131",
+          "type": "narration",
+          "text": "영화 속 두 사람은 작은 일로 자꾸 만났다.\n빌려준 물건을 돌려주고, 돌려받은 사람은 고맙다며 밥을 샀다.\n헤어질 때마다 다음 약속이 하나씩 생겼다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_132",
+          "type": "narration",
+          "text": "어두운 화면에서 밝은 장면으로 바뀌었다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_133",
+          "type": "narration",
+          "text": "소은이 웃고 있었다.\n내가 보고 있는 것을 알아챘는지, 웃음을 조금 거두고 화면에 집중했다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_134",
+          "type": "stage",
+          "text": "시간 경과 / 잔잔한 영화 음악",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_135",
+          "type": "narration",
+          "text": "영화 속 대사 음성  “그거 돌려주러 여기까지 왔어?”",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_136",
+          "type": "narration",
+          "text": "영화 속 대사 음성  “아니. 그거라도 있어야 보자고 할 것 같아서.”",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_137",
+          "type": "narration",
+          "text": "소은이 무릎 위의 가방끈을 가지런히 펴 놓았다. 가방끈을 놓은 손은 두 사람 사이의 팔걸이 끝에 살짝 올렸다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_138",
+          "type": "narration",
+          "text": "나는 컵을 들었다가 내려놓았다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_139",
+          "type": "narration",
+          "text": "팔걸이에 얹은 손이 소은의 손끝에 살짝 닿았다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_140",
+          "type": "dialogue",
+          "text": "“아.. 미안해요.”",
+          "branch": "②",
+          "location": "상영관",
+          "speaker": "소은 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_141",
+          "type": "dialogue",
+          "text": "“내가 미안.”",
+          "branch": "②",
+          "location": "상영관",
+          "speaker": "주인공 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_142",
+          "type": "narration",
+          "text": "나는 팔을 조금 안쪽으로 당겼다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_143",
+          "type": "narration",
+          "text": "소은이 낮게 말했다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_144",
+          "type": "dialogue",
+          "text": "“..그렇게 멀리 안 가도 되는데.”",
+          "branch": "②",
+          "location": "상영관",
+          "speaker": "소은 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_145",
+          "type": "narration",
+          "text": "어깨에 힘이 들어간 것을 깨닫고 자세를 풀었다.\n소은은 화면을 보고 있었지만, 입가가 조금 올라가 있었다.",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_146",
+          "type": "stage",
+          "text": "암전 / 영화 종료",
+          "branch": "②",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_147",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "②",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_148",
+          "type": "stage",
+          "text": "로비 영화 이야기를 빌려서",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_149",
+          "type": "narration",
+          "text": "밝은 로비로 나오자 소은이 안경을 고쳐 썼다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_150",
+          "type": "dialogue",
+          "text": "“오랜만에 로맨스 봤는데 재밌네.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_151",
+          "type": "dialogue",
+          "text": "“네...”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_152",
+          "type": "dialogue",
+          "text": "“중간부터는 그냥 사귀면 되겠던데.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_153",
+          "type": "narration",
+          "text": "소은이 작게 웃었다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_154",
+          "type": "dialogue",
+          "text": "“보는 사람이니까 알죠.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_155",
+          "type": "dialogue",
+          "text": "“그렇게 티를 내는데도?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_156",
+          "type": "dialogue",
+          "text": "“자기한테만 그러는 건지.. 모르잖아요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_157",
+          "type": "dialogue",
+          "text": "“그런가.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_158",
+          "type": "dialogue",
+          "text": "“원래 잘 챙겨주는 사람이면, 더요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_159",
+          "type": "narration",
+          "text": "소은은 말을 마치고 포스터 쪽을 봤다.\n나도 나란히 서서 영화 속 두 사람을 바라봤다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_160",
+          "type": "dialogue",
+          "text": "“그래서 마지막에 직접 물어본 게 좋았어.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_161",
+          "type": "dialogue",
+          "text": "“계속 만나고 싶은 거 맞냐고요?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_162",
+          "type": "dialogue",
+          "text": "“응.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_163",
+          "type": "narration",
+          "text": "소은이 고개를 끄덕였다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_164",
+          "type": "dialogue",
+          "text": "“물어보는 것도.. 용기 필요했을 것 같아요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_165",
+          "type": "narration",
+          "text": "잠깐 침묵이 흘렀다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_166",
+          "type": "dialogue",
+          "text": "“오빠는.. 오늘 왜 이거 골랐어요?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_167",
+          "type": "dialogue",
+          "text": "“너랑 보고 싶어서.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_168",
+          "type": "narration",
+          "text": "소은이 나를 올려다봤다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_169",
+          "type": "stage",
+          "text": "소은: 당황",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_170",
+          "type": "dialogue",
+          "text": "“끝나고 너랑 이런 얘기 하는 것도 재밌을 것 같았고.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_171",
+          "type": "dialogue",
+          "text": "“...아.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_172",
+          "type": "narration",
+          "text": "소은이 시선을 내렸다가 다시 들었다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_173",
+          "type": "dialogue",
+          "text": "“그럼.. 그 말도 한 번에 해 줘야죠..!”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_174",
+          "type": "dialogue",
+          "text": "“어떤 말?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_175",
+          "type": "dialogue",
+          "text": "“..나가요. 여기 계속 서 있었네.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_176",
+          "type": "narration",
+          "text": "소은이 먼저 출구 쪽으로 한 걸음 움직였다.\n나는 옆으로 따라갔다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_177",
+          "type": "dialogue",
+          "text": "“영화는 괜찮았어?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_178",
+          "type": "dialogue",
+          "text": "“네. 재밌었어요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_179",
+          "type": "dialogue",
+          "text": "“다음에도 이런 거 볼까?”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_180",
+          "type": "narration",
+          "text": "소은이 잠깐 나를 보았다.",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_181",
+          "type": "dialogue",
+          "text": "“..가끔은요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_182",
+          "type": "stage",
+          "text": "소은: 작은 미소",
+          "branch": "②",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_183",
+          "type": "dialogue",
+          "text": "“생각보다 좀... 집중해서 보게 되네요.”",
+          "branch": "②",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_184",
+          "type": "narration",
+          "text": "소은은 무엇에 집중했는지 덧붙이지 않았다.\n나도 더 묻지 않고 나란히 걸었다.",
+          "branch": "②",
+          "location": "로비",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_185",
+          "type": "stage",
+          "text": "암전 / 영화 데이트 종료",
+          "branch": "②",
+          "location": "로비",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_186",
+          "type": "stage",
+          "text": "영화 3 공포",
+          "branch": "③",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_187",
+          "type": "stage",
+          "text": "휴대폰 약속",
+          "branch": "③",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_188",
+          "type": "dialogue",
+          "text": "「공포 영화 하나 있네. 엄청 무섭다는데, 이건 어때?」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_189",
+          "type": "dialogue",
+          "text": "「그거 예고편은 봤어요..」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_190",
+          "type": "dialogue",
+          "text": "「볼 수 있겠어?」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_191",
+          "type": "dialogue",
+          "text": "「게임은 해봤는데 영화는 잘 안 봐서요」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_192",
+          "type": "narration",
+          "text": "잠깐 뒤 메시지가 더 온다.",
+          "branch": "③",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_193",
+          "type": "dialogue",
+          "text": "「오빠는 잘 봐요?」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_194",
+          "type": "dialogue",
+          "text": "「나도 놀라긴 해. 그래도 같이 보면 괜찮지 않을까.」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_195",
+          "type": "stage",
+          "text": "짧은 간격",
+          "branch": "③",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_196",
+          "type": "dialogue",
+          "text": "「그럼 볼게요..!」\n「너무 늦게 끝나는 건 아니죠?」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_197",
+          "type": "dialogue",
+          "text": "「응. 일곱 시 거야.」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "주인공 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_198",
+          "type": "dialogue",
+          "text": "「네. 좋아요」",
+          "branch": "③",
+          "location": "떡집",
+          "speaker": "소은 메시지",
+          "phone": true
+        },
+        {
+          "id": "d_movie_rev1_199",
+          "type": "stage",
+          "text": "휴대폰 화면 닫힘 / 암전",
+          "branch": "③",
+          "location": "떡집"
+        },
+        {
+          "id": "d_movie_rev1_200",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_201",
+          "type": "stage",
+          "text": "영화관 로비 아직은 괜찮음",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_202",
+          "type": "stage",
+          "text": "소은: 기본 표정",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_203",
+          "type": "dialogue",
+          "text": "“포스터부터 무섭네.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_204",
+          "type": "narration",
+          "text": "소은은 포스터 쪽을 짧게 보고 나를 봤다.",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_205",
+          "type": "dialogue",
+          "text": "“그렇게 계속 보면 더 무서워요...”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_206",
+          "type": "dialogue",
+          "text": "“벌써?”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_207",
+          "type": "dialogue",
+          "text": "“아직은.. 괜찮아요.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_208",
+          "type": "dialogue",
+          "text": "“아직은?”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_209",
+          "type": "dialogue",
+          "text": "“시작 안 했으니까.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_210",
+          "type": "narration",
+          "text": "소은이 표에 적힌 상영관 번호를 확인했다.",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_211",
+          "type": "dialogue",
+          "text": "“게임은 제가 멈출 수 있잖아요.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_212",
+          "type": "dialogue",
+          "text": "“영화는 안 멈춰주지.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_213",
+          "type": "narration",
+          "text": "소은이 나를 바라봤다.",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_214",
+          "type": "dialogue",
+          "text": "“...그걸 지금 생각했어요.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_215",
+          "type": "dialogue",
+          "text": "“다른 거 볼까?”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_216",
+          "type": "narration",
+          "text": "소은이 잠깐 망설이다 고개를 젓는다. 조금 작은 목소리로 덧붙인다.",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_217",
+          "type": "dialogue",
+          "text": "“아뇨.. 볼래요.”",
+          "branch": "③",
+          "location": "영화관 로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_218",
+          "type": "stage",
+          "text": "배경 전환: 상영관",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_219",
+          "type": "stage",
+          "text": "상영관 게임처럼 되지 않는 것",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_220",
+          "type": "stage",
+          "text": "환경음: 낮은 진동음",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_221",
+          "type": "stage",
+          "text": "소은: 긴장한 기본 표정",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_222",
+          "type": "narration",
+          "text": "영화가 시작된 지 얼마 지나지 않아 소은의 손이 가방끈을 잡았다.\n주인공이 빈 복도를 걷는 장면이 길게 이어졌다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_223",
+          "type": "dialogue",
+          "text": "“저 문 뒤에.. 있을 것 같은데.”",
+          "branch": "③",
+          "location": "상영관",
+          "speaker": "소은 · 아주 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_224",
+          "type": "narration",
+          "text": "나는 대답 대신 고개를 끄덕였다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_225",
+          "type": "stage",
+          "text": "효과음: 천천히 문이 열리는 소리",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_226",
+          "type": "narration",
+          "text": "문 뒤에는 아무것도 없었다.\n소은의 어깨가 조금 내려갔다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_227",
+          "type": "stage",
+          "text": "갑작스러운 효과음 / 짧은 화면 밝기 변화",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_228",
+          "type": "dialogue",
+          "text": "“읏..!”",
+          "branch": "③",
+          "location": "상영관",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_229",
+          "type": "narration",
+          "text": "소은이 몸을 움츠렸다. 나도 동시에 등받이에 몸을 부딪쳤다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_230",
+          "type": "narration",
+          "text": "잠시 뒤 두 사람이 눈을 마주친다. 소은이 주인공의 굳은 어깨를 보고, 놀란 얼굴 그대로 조금 웃는다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_231",
+          "type": "narration",
+          "text": "소은의 어깨에서 조금 힘이 빠진다. 화면이 다시 어두워지자 가방끈을 고쳐 잡는다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_232",
+          "type": "stage",
+          "text": "시간 경과",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_233",
+          "type": "narration",
+          "text": "화면 속 인물이 어두운 계단 아래를 내려다봤다.\n소은이 내 쪽으로 조금 기울었다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_234",
+          "type": "dialogue",
+          "text": "“지나가면.. 알려줘요.”",
+          "branch": "③",
+          "location": "상영관",
+          "speaker": "소은 · 아주 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_235",
+          "type": "narration",
+          "text": "주인공이 작게 고개를 끄덕인다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_236",
+          "type": "narration",
+          "text": "소은은 눈을 내리깔았지만 소리가 날 때마다 어깨가 움직였다.\n나는 화면에서 시선을 떼지 않았다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_237",
+          "type": "stage",
+          "text": "긴 침묵 / 공포 효과음 / 다시 정적",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_238",
+          "type": "dialogue",
+          "text": "“이제—”",
+          "branch": "③",
+          "location": "상영관",
+          "speaker": "주인공 · 아주 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_239",
+          "type": "narration",
+          "text": "소은이 조심스럽게 고개를 들었다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_240",
+          "type": "narration",
+          "text": "말을 마치기도 전에 화면이 바뀌며 큰 소리가 터진다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_241",
+          "type": "stage",
+          "text": "소은: 놀람",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_242",
+          "type": "narration",
+          "text": "내 소매 끝이 팽팽해졌다.\n소은이 손끝으로 붙잡고 있었다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_243",
+          "type": "narration",
+          "text": "소은이 주인공을 본다. 눈이 조금 커져 있다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_244",
+          "type": "narration",
+          "text": "주인공도 놀란 얼굴로 소은을 본다. 미처 입을 다물지 못하고 있다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_245",
+          "type": "narration",
+          "text": "소은이 자기 손을 보고 놓으려 했다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_246",
+          "type": "dialogue",
+          "text": "“괜찮아.”",
+          "branch": "③",
+          "location": "상영관",
+          "speaker": "주인공 · 작은 목소리"
+        },
+        {
+          "id": "d_movie_rev1_247",
+          "type": "narration",
+          "text": "소은은 잠깐 망설이다가 소매 끝만 조금 느슨하게 잡았다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_248",
+          "type": "narration",
+          "text": "다음 장면이 밝아졌을 때 손이 떨어졌다.\n소매에는 작은 주름이 남았다.",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_249",
+          "type": "stage",
+          "text": "암전 / 영화 종료",
+          "branch": "③",
+          "location": "상영관"
+        },
+        {
+          "id": "d_movie_rev1_250",
+          "type": "stage",
+          "text": "배경 전환: 영화관 로비",
+          "branch": "③",
+          "location": "영화관 로비"
+        },
+        {
+          "id": "d_movie_rev1_251",
+          "type": "stage",
+          "text": "로비 서로 봐주기로 하는 것",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_252",
+          "type": "stage",
+          "text": "환경음: 로비의 밝은 생활 소음",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_253",
+          "type": "narration",
+          "text": "소은은 밝은 로비를 한 번 둘러봤다.\n그러고는 길게 숨을 내쉬었다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_254",
+          "type": "dialogue",
+          "text": "“괜찮아?”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_255",
+          "type": "dialogue",
+          "text": "“네.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_256",
+          "type": "narration",
+          "text": "잠깐 뒤.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_257",
+          "type": "dialogue",
+          "text": "“여기는.. 괜찮아요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_258",
+          "type": "dialogue",
+          "text": "“생각보다 훨씬 무서웠어.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_259",
+          "type": "dialogue",
+          "text": "“그러니까요..! 문 뒤에 없었으면 그냥 넘어가도 되는데.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_260",
+          "type": "dialogue",
+          "text": "“다른 데서 나오더라.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_261",
+          "type": "dialogue",
+          "text": "“알아요. 봤어요..!”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_262",
+          "type": "dialogue",
+          "text": "“중간에 눈 감았잖아.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_263",
+          "type": "narration",
+          "text": "소은이 나를 본다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_264",
+          "type": "dialogue",
+          "text": "“계속 감고 있던 건 아니에요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_265",
+          "type": "dialogue",
+          "text": "“….”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_266",
+          "type": "dialogue",
+          "text": "“중요한 건 다 봤어요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_267",
+          "type": "dialogue",
+          "text": "“그럼 마지막에 계단에서…….”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_268",
+          "type": "dialogue",
+          "text": "“그건 말하지 마요..!”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_269",
+          "type": "narration",
+          "text": "소은이 급하게 말을 끊고는 민망한 듯 웃었다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_270",
+          "type": "dialogue",
+          "text": "“...지금은요. 겨우 생각 안 하고 있었는데.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_271",
+          "type": "dialogue",
+          "text": "“알았어.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_272",
+          "type": "narration",
+          "text": "소은의 시선이 내 소매로 내려갔다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_273",
+          "type": "dialogue",
+          "text": "“아.. 옷 잡아서 미안해요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_274",
+          "type": "dialogue",
+          "text": "“이 정도는 괜찮아.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_275",
+          "type": "dialogue",
+          "text": "“저도 모르게 잡았네...”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_276",
+          "type": "dialogue",
+          "text": "“나도 아까 등받이에 쿵 부딪쳤어.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_277",
+          "type": "narration",
+          "text": "소은이 고개를 들었다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_278",
+          "type": "dialogue",
+          "text": "“그 소리.. 오빠였어요?”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_279",
+          "type": "dialogue",
+          "text": "“들렸어?”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_280",
+          "type": "stage",
+          "text": "소은: 작게 웃는 표정",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_281",
+          "type": "dialogue",
+          "text": "“옆에서 갑자기 쿵해서 더 놀랐는데..!”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_282",
+          "type": "dialogue",
+          "text": "“미안. 그건 나였어.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_283",
+          "type": "narration",
+          "text": "소은이 웃었다. 그제야 어깨에서 힘이 조금 빠졌다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_284",
+          "type": "dialogue",
+          "text": "“다음에는 덜 무서운 걸로 보자.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_285",
+          "type": "dialogue",
+          "text": "“다음에는.. 밝은 거요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_286",
+          "type": "dialogue",
+          "text": "“로맨스?”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_287",
+          "type": "dialogue",
+          "text": "“사람이 문 열어도 아무 일 없는 거면 돼요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_288",
+          "type": "narration",
+          "text": "나는 웃으며 출구 쪽을 가리켰다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_289",
+          "type": "dialogue",
+          "text": "“가자. 데려다줄게.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_290",
+          "type": "narration",
+          "text": "소은이 입을 열었다가 잠깐 멈췄다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_291",
+          "type": "dialogue",
+          "text": "“...네. 오늘은 부탁할게요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_292",
+          "type": "narration",
+          "text": "나란히 걷기 시작하자 소은이 조용히 덧붙였다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_293",
+          "type": "dialogue",
+          "text": "“집 가는 길에 영화 얘기는 하지 말고요..!”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_294",
+          "type": "dialogue",
+          "text": "“알았어. 다른 얘기 하자.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "주인공"
+        },
+        {
+          "id": "d_movie_rev1_295",
+          "type": "dialogue",
+          "text": "“네. 아무거나 다른 거요.”",
+          "branch": "③",
+          "location": "로비",
+          "speaker": "소은"
+        },
+        {
+          "id": "d_movie_rev1_296",
+          "type": "stage",
+          "text": "암전",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_297",
+          "type": "narration",
+          "text": "집까지 가는 동안에는 가게에서 있었던 일을 이야기했다.\n소은은 평소보다 조금 가까이서 걸으며, 가끔 작게 웃었다.",
+          "branch": "③",
+          "location": "로비"
+        },
+        {
+          "id": "d_movie_rev1_298",
+          "type": "stage",
+          "text": "영화 데이트 종료",
+          "branch": "③",
+          "location": "로비"
+        }
+      ],
+      "revision": 1,
+      "legacyCursors": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        14,
+        15,
+        17,
+        18,
+        19,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        24,
+        25,
+        26,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        64,
+        65,
+        66,
+        66,
+        67,
+        68,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        104,
+        105,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        112,
+        113,
+        114,
+        115,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        131,
+        131,
+        132,
+        133,
+        133,
+        134,
+        135,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        184,
+        185,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        218,
+        219,
+        220,
+        221,
+        222,
+        222,
+        223,
+        224,
+        225,
+        226,
+        226,
+        227,
+        228,
+        229,
+        230,
+        230,
+        230,
+        231,
+        231,
+        231,
+        232,
+        233,
+        233,
+        234,
+        234,
+        235,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        297,
+        298,
+        299
+      ]
+    },
+    {
+      "id": "d_beer",
+      "activityId": "d_beer",
+      "title": "간단한 맥주",
+      "nodes": [
+        {
+          "id": "d_beer_000",
+          "type": "stage",
+          "text": "떡집",
+          "location": "떡집",
+          "phone": true
+        },
+        {
+          "id": "d_beer_001",
+          "type": "stage",
+          "text": "배경: 영업을 마친 떡집 / 효과음: 문 잠기는 소리, 휴대폰 진동",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_002",
+          "type": "narration",
+          "text": "진열대 불을 끄고 문을 잠근다. 문고리를 한 번 당겨 보는데, 주머니에서 휴대폰이 울린다.",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_003",
+          "type": "stage",
+          "text": "휴대폰 화면 / 대화 상대: 임소은",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_004",
+          "type": "dialogue",
+          "text": "「오빠, 가게 끝났어요..?」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_005",
+          "type": "dialogue",
+          "text": "「응. 방금 문 잠갔어. 너도 일 끝났어?」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_006",
+          "type": "dialogue",
+          "text": "「네. 혹시 저랑 치킨에 맥주 한 잔 할래요?」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_007",
+          "type": "narration",
+          "text": "열쇠를 주머니에 넣으려다 만다. 일단 ‘좋아’부터 보낸다.",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_008",
+          "type": "dialogue",
+          "text": "「좋아」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_009",
+          "type": "dialogue",
+          "text": "「지금 갈게」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_010",
+          "type": "dialogue",
+          "text": "「오빠.. 어디로 오는지는 알아요?」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_011",
+          "type": "dialogue",
+          "text": "「아. 치킨부터 읽고 보냈네」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_012",
+          "type": "dialogue",
+          "text": "「앞에 ‘저랑’도 있었는데요..」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_013",
+          "type": "dialogue",
+          "text": "「그건 두 번 읽었지」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_014",
+          "type": "narration",
+          "text": "읽음 표시가 뜬다. 답장이 오기 전에 열쇠부터 주머니에 넣는다.",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_015",
+          "type": "dialogue",
+          "text": "「아..! 골목 안 호프집이에요. 저 지금 앞에 있어요」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_016",
+          "type": "dialogue",
+          "text": "「거기서 봐. 치킨은 먼저 시켜도 돼」",
+          "speaker": "주인공 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_017",
+          "type": "dialogue",
+          "text": "「그럼 후라이드요!」",
+          "speaker": "소은 메시지",
+          "location": "떡집",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_beer_018",
+          "type": "stage",
+          "text": "휴대폰 화면 닫힘 / 배경 전환: 호프집",
+          "location": "떡집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_019",
+          "type": "stage",
+          "text": "호프집",
+          "location": "호프집"
+        },
+        {
+          "id": "d_beer_020",
+          "type": "stage",
+          "text": "배경: 호프집 벽 쪽 테이블 / 환경음: 주문을 받는 소리, 접시 내려놓는 소리",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_021",
+          "type": "narration",
+          "text": "소은이 두 사람의 잔을 옆으로 민다. 갓 나온 후라이드에서 김이 올라온다. 소은이 닭다리 하나를 집어 내 접시 위에 놓는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_022",
+          "type": "dialogue",
+          "text": "“오빠, 이쪽이 더 바삭해 보여요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_023",
+          "type": "dialogue",
+          "text": "“첫 조각부터 닭다리야?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_024",
+          "type": "dialogue",
+          "text": "“제 것도 여기 있거든요..!”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_025",
+          "type": "narration",
+          "text": "한입 베어 무니 껍질이 바삭하게 부서진다. 안쪽 살은 뜨겁다. 내가 급히 잔을 찾자 소은이 자기 닭다리를 들고 웃는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_026",
+          "type": "dialogue",
+          "text": "“저는 좀 식혀 먹으려고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_027",
+          "type": "dialogue",
+          "text": "“그 얘길 먼저 했어야지.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_028",
+          "type": "dialogue",
+          "text": "“오빠가 먼저 먹었잖아요..!”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_029",
+          "type": "narration",
+          "text": "소은이 닭다리를 내려놓고 손끝을 냅킨에 닦는다. 휴대폰에서 그림을 찾아 내 쪽으로 돌려 준다. 과잠을 입은 단발 여자 캐릭터가 동아리방 책상에 앉아 그림을 그리고 있다. 걷어 올린 소매 끝에 검은 연필 자국이 번져 있다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_030",
+          "type": "dialogue",
+          "text": "“오늘 방송에서 애니 여캐 추천받아서 그렸거든요. 이 캐릭터는 대학생인데, 과잠 입고 동아리방에 있는 걸 보고 싶다는 분이 계셨어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_031",
+          "type": "dialogue",
+          "text": "“소매에 이거 묻은 것도 그린 거야?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_032",
+          "type": "dialogue",
+          "text": "“그거 봤어요..? 네! 저도 저렇게 그리고 나면 소매가 먼저 까매지거든요. 채팅에서 ‘제 과잠도 저래요’ 하는 분이 계셔서, 그분이랑 한참 웃었어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_033",
+          "type": "narration",
+          "text": "소은이 화면을 확대해 소매를 보여 준다. 반대쪽 소매는 연필을 쥐지 않는 손등까지 내려와 있다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_034",
+          "type": "dialogue",
+          "text": "“저 이런 거 그리는 게 좋아요. 제가 슬쩍 넣은 걸 누가 보고 자기 얘기를 해 주면, 거기서 또 그리고 싶은 게 생기잖아요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_035",
+          "type": "dialogue",
+          "text": "“다른 애도 그렸어? 있으면 더 보고 싶은데.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_036",
+          "type": "narration",
+          "text": "소은의 손가락이 사진을 넘기려다 멈춘다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_037",
+          "type": "dialogue",
+          "text": "“몇 장 있어요. 원래는 더 받을 생각이었는데.. 이거 그리다가 접수를 닫았어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_038",
+          "type": "stage",
+          "text": "호프집",
+          "location": "호프집"
+        },
+        {
+          "id": "d_beer_039",
+          "type": "dialogue",
+          "text": "“무슨 일 있었어?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_040",
+          "type": "dialogue",
+          "text": "“캐릭터 이름 받고 있는데 몇 분이 ‘이터널 리바운드 추천이요’ 하고 올리셨어요. 그걸 보고 다른 분들이 ‘그래서 그 게임 오늘 해요?’ 하고 묻고, 또 다른 분은 ‘그림 방송인데 게임을 왜 추천해요?’ 하고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_041",
+          "type": "dialogue",
+          "text": "“그림 그리는데도 그 얘기가 계속 나왔어?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_042",
+          "type": "dialogue",
+          "text": "“네. 제가 오늘은 애니 캐릭터만 받는다고 했는데, ‘난 그 게임 싫은데 왜 자꾸 하래요?’가 올라오고... 이제는 제가 뭐라고 하기도 전에 서로 대답하고 있더라고요. 그림 얘기는 써도 금방 위로 밀리고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_043",
+          "type": "narration",
+          "text": "소은이 화면을 끄고 휴대폰을 내려놓는다. 손가락은 가장자리에서 떨어지지 않는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_044",
+          "type": "dialogue",
+          "text": "“일단 펜 놓고 그 얘기는 여기까지만 하자고 했어요. 근데 제가 말하는 동안에도 계속 올라와서, 결국 새 신청 닫고 채팅 쓰는 간격도 늘렸어요. 화면에도 오늘은 그림 방송이라고 다시 띄우고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_045",
+          "type": "dialogue",
+          "text": "“그러고 나서야 좀 가라앉았어?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_046",
+          "type": "dialogue",
+          "text": "“한참 지나서요. 누가 ‘과잠에 무슨 글자 넣어요?’ 하고 물어봐서, 얼른 그림 확대해서 그 얘기 했어요. 그때 겨우 돌아왔어요. 받아 둔 그림은 다 그렸는데, 끝날 때까지 채팅창을 자꾸 보게 되더라고요. 또 시작할까 봐.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_047",
+          "type": "narration",
+          "text": "옆 테이블에 새 접시가 놓인다. 소은은 컵 옆에 고인 물기를 손끝으로 밀어 본다. 나는 잔을 내려놓고 기다린다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_048",
+          "type": "dialogue",
+          "text": "“혼자 방송하면 이럴 때마다 어디서 끊을지 제가 정해야 돼요. 그러고 바로 그림도 그리고, 다음 말도 해야 하고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_049",
+          "type": "narration",
+          "text": "소은이 흘러내린 안경을 고쳐 쓴다. 작은 목소리로 한마디를 더 한다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_050",
+          "type": "dialogue",
+          "text": "“오늘도 옆에 한 명만 있었으면.. ‘나 잠깐 자리 비워도 돼?’ 그거 물어보고 싶었어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_051",
+          "type": "dialogue",
+          "text": "“그 와중에 계속 진행해야 했으니까. 잠깐 숨 돌릴 틈이 있었으면 좋았겠다.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_052",
+          "type": "narration",
+          "text": "소은이 고개를 끄덕인다. 컵 옆에 두었던 손을 거두고 냅킨에 물기를 닦는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_053",
+          "type": "dialogue",
+          "text": "“집에 바로 가면 또 다시보기 켜 놓고 제가 한 말만 돌려 들을 것 같았어요. 그래서 오빠한테 연락했어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_054",
+          "type": "dialogue",
+          "text": "“잘 불렀어. 치킨도 아직 남았네. 우리 천천히 먹자.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_055",
+          "type": "narration",
+          "text": "소은이 나를 본다. 잠시 뒤 물을 한 모금 마시고 휴대폰 화면을 다시 켠다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_056",
+          "type": "dialogue",
+          "text": "“방송에서 이 소매 얘기해 준 분 있잖아요. 학교 동아리에서 친구들이랑 같이 그림 그린대요. 오빠 학교에도 그런 데 있었어요?”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_057",
+          "type": "dialogue",
+          "text": "“모집 포스터는 봤는데, 무슨 동아리였는진 가물가물해.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_058",
+          "type": "dialogue",
+          "text": "“나중에 오빠 학교 가면.. 저 그 게시판도 보고 싶어요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_059",
+          "type": "dialogue",
+          "text": "“그래. 같이 찾아보자.”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_060",
+          "type": "stage",
+          "text": "호프집",
+          "location": "호프집"
+        },
+        {
+          "id": "d_beer_061",
+          "type": "stage",
+          "text": "시간 경과 / 접시에 치킨이 몇 조각 남아 있다",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_062",
+          "type": "narration",
+          "text": "소은의 볼에 옅게 열이 올랐다. 맥주잔으로 가던 손이 옆의 물컵을 집는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_063",
+          "type": "dialogue",
+          "text": "“다음엔 채팅 정리하고, 잠깐 물 마시고 오겠다고 할래요. 돌아와서 하던 그림 마저 그리고요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_064",
+          "type": "narration",
+          "text": "소은이 혼자 고개를 크게 끄덕인다. 허리를 꼿꼿이 펴고 물컵을 두 손으로 든다. 나도 건배인 줄 알고 잔을 든다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_065",
+          "type": "dialogue",
+          "text": "“좋습니다. 저 임소은, 다음 방송도! 힘내겠습니다..!”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_066",
+          "type": "narration",
+          "text": "목소리가 생각보다 크게 나왔다. 소은이 물컵을 낮추고, 마주 들린 내 잔을 본다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_067",
+          "type": "dialogue",
+          "text": "“나도 같이 힘내면 돼?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_068",
+          "type": "dialogue",
+          "text": "“저한테 하는 말이에요! 오빠는 벌써 퇴근했잖아요..!”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_069",
+          "type": "narration",
+          "text": "소은이 잠깐 생각한다. 물을 한 모금 마시고 컵을 내려놓는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_070",
+          "type": "dialogue",
+          "text": "“...아, 저도 이제 퇴근할래요. 오늘 방송은 여기까지입니다.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_071",
+          "type": "narration",
+          "text": "소은이 고개를 살짝 숙이다 말고 눈만 들어 나를 본다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_072",
+          "type": "dialogue",
+          "text": "“박수는 한 번만요.”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_073",
+          "type": "narration",
+          "text": "내가 손뼉을 한 번 치자 소은이 웃음을 터뜨린다. 소은은 가운데로 접시를 끌어당겨 치킨 한 조각을 집는다.",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_074",
+          "type": "dialogue",
+          "text": "“끝난 거 아니었어?”",
+          "speaker": "주인공",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_075",
+          "type": "dialogue",
+          "text": "“방송이요. 치킨은 아직 따뜻하잖아요..!”",
+          "speaker": "소은",
+          "location": "호프집",
+          "branch": ""
+        },
+        {
+          "id": "d_beer_076",
+          "type": "stage",
+          "text": "두 사람이 치킨을 마저 먹는다 / 암전 / 데이트 종료",
+          "location": "호프집",
+          "branch": ""
+        }
+      ]
+    },
+    {
+      "id": "d_karaoke",
+      "activityId": "d_karaoke",
+      "title": "한 곡만요",
+      "nodes": [
+        {
+          "id": "d_karaoke_000",
+          "type": "stage",
+          "text": "방앗간 앞",
+          "location": "방앗간 앞",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_001",
+          "type": "narration",
+          "text": "떡남이 셔터를 내리고 자물쇠를 채운다. 앞치마를 접어 가방에 넣는데 휴대폰이 울린다.",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_002",
+          "type": "dialogue",
+          "text": "「오빠, 오늘 장사 끝났어요?」",
+          "speaker": "소은 · 문자",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_003",
+          "type": "dialogue",
+          "text": "「응. 방금 문 닫았어.」",
+          "speaker": "떡남 · 문자",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_004",
+          "type": "narration",
+          "text": "입력 중 표시가 켜졌다 꺼진다. 떡남이 열쇠를 주머니에 넣을 때쯤 문자가 온다.",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_005",
+          "type": "dialogue",
+          "text": "「저도 방송 껐어요. 지금 노래방 갈래요..? 오빠랑 한 곡만 부르고 싶어요.」",
+          "speaker": "소은 · 문자",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_006",
+          "type": "dialogue",
+          "text": "「좋지. 어디야?」",
+          "speaker": "떡남 · 문자",
+          "location": "방앗간 앞",
+          "branch": "",
+          "phone": true
+        },
+        {
+          "id": "d_karaoke_007",
+          "type": "narration",
+          "text": "건너편 골목에서 소은이 고개를 내민다. 방송할 때 옆머리를 고정한 작은 핀이 그대로다. 소매 밖으로 손끝만 내밀어 흔든다.",
+          "location": "방앗간 앞",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_008",
+          "type": "narration",
+          "text": "떡남이 길을 건넌다. 가까이서 보니 소은의 안경테 아래로 눈을 비빈 자국이 남아 있다.",
+          "location": "방앗간 앞",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_009",
+          "type": "dialogue",
+          "text": "“방송 끄고 한참 의자에만 앉아 있었어요. 그러다 겨우 일어났는데, 다시 앉으면 진짜 못 나올 것 같아서 그냥 나왔어요.”",
+          "speaker": "소은",
+          "location": "방앗간 앞",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_010",
+          "type": "narration",
+          "text": "소은이 골목 끝에 켜진 노래방 간판을 가리킨다.",
+          "location": "방앗간 앞",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_011",
+          "type": "dialogue",
+          "text": "“저기요. 전에 지나가다가 일본 노래 된다고 붙여 놓은 거 봤어요.”",
+          "speaker": "소은",
+          "location": "방앗간 앞",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_012",
+          "type": "stage",
+          "text": "노래방",
+          "location": "노래방"
+        },
+        {
+          "id": "d_karaoke_013",
+          "type": "narration",
+          "text": "방에 들어서자 옆방의 발라드가 벽 너머로 웅웅 울린다. 소은이 마이크를 집어 들었다가 무릎에 내려놓는다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_014",
+          "type": "dialogue",
+          "text": "“오늘 방송에서 그림 프로그램이 한 번 꺼졌어요. 다시 열어 보니까 밑그림만 남아 있는 거예요. 노을 색까지 다 올렸는데..”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_015",
+          "type": "dialogue",
+          "text": "“방송 켜 놓고 그걸 다시 그렸어?”",
+          "speaker": "떡남",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_016",
+          "type": "dialogue",
+          "text": "“네. 다들 기다리니까요. 노을 색 다시 맞추면서 계속 말을 했는데, 끝나고 나니까 제가 무슨 말을 했는지도 모르겠더라고요.”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_017",
+          "type": "narration",
+          "text": "떡남이 생수병 뚜껑을 열어 소은 앞에 놓는다. 소은이 물을 한 모금 마시고 숨을 길게 내쉰 뒤, 리모컨을 떡남 쪽으로 밀어 준다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_018",
+          "type": "dialogue",
+          "text": "“오빠, 점수 끌 수 있어요? 오늘 첫 곡은 그냥 부르고 싶어요.”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_019",
+          "type": "narration",
+          "text": "떡남이 점수 표시를 끄고 리모컨을 돌려준다. 소은은 애니메이션 『별사탕 항로』의 오프닝 〈전속력 별똥별〉을 고른다. 전주에 드럼이 터지자 운동화 뒤축부터 박자를 탄다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_020",
+          "type": "narration",
+          "text": "떡남이 제목을 보고 뭐라 말하려는데 소은이 입가에 손가락을 댄다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_021",
+          "type": "dialogue",
+          "text": "“쉿. 저 여기부터 좋아해요.”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_022",
+          "type": "narration",
+          "text": "마이크를 두 손으로 감싸 쥐고 앉아 있던 소은이 후렴에서 벌떡 일어난다. 안경이 코끝까지 내려와도 고개만 살짝 젖히고 끝까지 부른다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_023",
+          "type": "narration",
+          "text": "첫 곡이 끝나고서야 소은이 안경을 올린다. 숨을 고르고 리모컨을 떡남의 무릎 위에 올린다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_024",
+          "type": "dialogue",
+          "text": "“한 곡만 부른다며.”",
+          "speaker": "떡남",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_025",
+          "type": "dialogue",
+          "text": "“제 거 한 곡 불렀으니까 이제 오빠 차례요. 저 탬버린 칠래요.”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_026",
+          "type": "narration",
+          "text": "떡남이 J팝 〈밤바람 페달〉을 고른다. 떡남이 먼저 부르는 동안 소은은 소파에 걸터앉아 탬버린을 친다. 후렴이 오자 탬버린을 탁자에 놓고 마이크를 든다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_027",
+          "type": "narration",
+          "text": "떡남의 음이 엇나간다. 소은이 떡남과 눈이 마주치자 웃음이 터져 다음 소절까지 놓친다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_028",
+          "type": "dialogue",
+          "text": "“아, 어디지?”",
+          "speaker": "떡남",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_029",
+          "type": "dialogue",
+          "text": "“다음 줄 같이요..!”",
+          "speaker": "소은",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_030",
+          "type": "narration",
+          "text": "소은이 손가락으로 화면을 짚자 둘이 같은 소절에 들어간다. 가사 자막이 사라지고도 반주가 남자 둘은 마이크를 내린 채 어깨를 들썩인다.",
+          "location": "노래방",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_031",
+          "type": "stage",
+          "text": "귀갓길",
+          "location": "귀갓길"
+        },
+        {
+          "id": "d_karaoke_032",
+          "type": "narration",
+          "text": "노래방 문을 밀고 나오자 서늘한 바람이 달아오른 볼을 식힌다. 소은이 소매 밖으로 손을 꺼내 양팔을 쭉 뻗는다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_033",
+          "type": "dialogue",
+          "text": "“아, 개운해요. 오빠한테 문자하길 잘했어요.”",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_034",
+          "type": "dialogue",
+          "text": "“나도. 마감할 땐 집 가서 바로 누울 생각이었는데.”",
+          "speaker": "떡남",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "d_karaoke_035",
+          "type": "narration",
+          "text": "떡남도 어깨를 크게 한 번 돌린다. 둘은 가벼운 걸음으로 골목을 나선다.",
+          "location": "귀갓길",
+          "branch": ""
+        }
+      ]
+    },
+    {
+      "id": "w_artshop",
+      "activityId": "w_artshop",
+      "title": "화방과 독립서점",
+      "nodes": [
+        {
+          "id": "w_artshop_000",
+          "type": "stage",
+          "text": "화방 앞",
+          "location": "화방 앞"
+        },
+        {
+          "id": "w_artshop_001",
+          "type": "narration",
+          "text": "낮, 광역시 상점가의 화방 앞.",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_002",
+          "type": "narration",
+          "text": "소은이 유리문 너머를 들여다보다 주인공을 돌아본다. 잡고 있던 가방끈을 한 번 고쳐 잡는다.",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_003",
+          "type": "dialogue",
+          "text": "오빠, 이쪽이에요. 저.. 펜부터 볼게요. 좀 오래 걸릴 수도 있는데...",
+          "speaker": "소은",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_004",
+          "type": "dialogue",
+          "text": "나도 같이 볼래. 혼자 보면 뭐가 다른지도 모르겠어.",
+          "speaker": "주인공",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_005",
+          "type": "dialogue",
+          "text": "아, 그럼.. 제가 아는 건 알려줄게요.",
+          "speaker": "소은",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_006",
+          "type": "dialogue",
+          "text": "응. 천천히 보자.",
+          "speaker": "주인공",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_007",
+          "type": "narration",
+          "text": "문을 열고 들어간 소은이 필기도구 진열대 앞에서 걸음을 멈춘다. 잡고 있던 가방끈을 놓는다.",
+          "location": "화방 앞",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_008",
+          "type": "stage",
+          "text": "화방",
+          "location": "화방"
+        },
+        {
+          "id": "w_artshop_009",
+          "type": "narration",
+          "text": "시필용 붓펜과 종이가 놓인 진열대.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_010",
+          "type": "narration",
+          "text": "소은이 붓펜으로 선을 긋는다. 끝에서 펜을 살짝 들어 올리더니, 곧 종이를 주인공 쪽으로 내민다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_011",
+          "type": "dialogue",
+          "text": "앗, 이거..! 오빠, 여기 봐요. 끝에서 힘을 빼면.. 이렇게! 머리카락 끝처럼 얇아지죠?",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_012",
+          "type": "dialogue",
+          "text": "머리카락은 그렇게 한 가닥씩 그리는 거야?",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_013",
+          "type": "narration",
+          "text": "소은이 짧은 선들을 덧붙여 머리카락 모양을 만든다. 빈 곳을 가리키던 펜 끝이 곧 다른 쪽으로 움직인다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_014",
+          "type": "dialogue",
+          "text": "꼭 그렇지는 않고요. 몇 가닥은 이렇게 모아서 슥! 끝을 전부 채우면 답답해 보여서, 여기는 조금 남기는 거예요. 이쪽도 비워 두면 흩어지는 것 같아서.. 아, 여기 보세요. 이 부분은—",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_015",
+          "type": "narration",
+          "text": "설명하던 소은이 주인공을 본다. 주인공은 종이 옆에 손을 올린 채 펜 끝을 따라 보고 있다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_016",
+          "type": "narration",
+          "text": "소은이 말을 멈췄다가 작게 웃는다. 종이의 빈 쪽과 펜을 내준다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_017",
+          "type": "dialogue",
+          "text": "아.. 저만 신났네. 오빠도 써 볼래요? 이쪽 비워 둘게요.",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_018",
+          "type": "dialogue",
+          "text": "이거면 나도 뭔가 그릴 수 있겠는데.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_019",
+          "type": "narration",
+          "text": "주인공이 선을 긋는다. 중간부터 굵어지더니 끝이 옆으로 휙 꺾인다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_020",
+          "type": "narration",
+          "text": "소은이 입술을 꾹 누른다. 웃음이 조금 새어 나온다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_021",
+          "type": "dialogue",
+          "text": "왜 내 것만 이래.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_022",
+          "type": "dialogue",
+          "text": "잠깐.. 오빠, 너무 꽉 잡았잖아요..!",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_023",
+          "type": "dialogue",
+          "text": "펜이 긴장한 거 아냐?",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_024",
+          "type": "dialogue",
+          "text": "펜은 잘못 없어요!",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_025",
+          "type": "narration",
+          "text": "주인공이 웃으며 손에 힘을 풀고 펜을 돌려준다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_026",
+          "type": "choice",
+          "text": "소은에게 뭐라고 할까?",
+          "location": "화방",
+          "options": [
+            {
+              "text": "아, 네가 끝에서 힘 빼던 게 이거였구나.",
+              "branch": "1A"
+            },
+            {
+              "text": "이건 원래 이렇게 생긴 캐릭터야.",
+              "branch": "1B"
+            }
+          ]
+        },
+        {
+          "id": "w_artshop_027",
+          "type": "dialogue",
+          "text": "아, 네가 끝에서 힘 빼던 게 이거였구나.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_028",
+          "type": "dialogue",
+          "text": "..그것도 보고 있었어요?",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_029",
+          "type": "dialogue",
+          "text": "응. 난 똑같이 하는 줄 알았는데.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_030",
+          "type": "dialogue",
+          "text": "그럼 이쪽으로 와 봐요. 종이도 오빠 쪽으로 돌려 놓을게요.",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_031",
+          "type": "narration",
+          "text": "소은이 옆자리를 조금 비운다. 주인공이 한 걸음 다가오자 잠깐 그쪽을 보았다가 종이로 눈을 돌린다. 펜은 여전히 종이의 빈 곳을 가리키고 있다.",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_032",
+          "type": "dialogue",
+          "text": "..이제 잘 보이죠?",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1A"
+        },
+        {
+          "id": "w_artshop_033",
+          "type": "dialogue",
+          "text": "이건 원래 이렇게 생긴 캐릭터야.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_034",
+          "type": "dialogue",
+          "text": "아, 그럼.. 눈도 그려 줘야겠네요. 이렇게!",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_035",
+          "type": "narration",
+          "text": "소은이 꺾인 선 끝에 눈 두 개를 그려 넣는다. 주인공이 그림을 가까이 본다.",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_036",
+          "type": "dialogue",
+          "text": "나한테 화난 것 같은데.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_037",
+          "type": "dialogue",
+          "text": "그린 사람한테.. 할 말이 있나 봐요.",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_038",
+          "type": "dialogue",
+          "text": "눈은 네가 그렸잖아.",
+          "speaker": "주인공",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_039",
+          "type": "dialogue",
+          "text": "...아.",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_040",
+          "type": "narration",
+          "text": "소은이 펜을 쥔 채 멈춘다. 먼저 웃는 주인공을 보고, 결국 소은도 웃음을 터뜨린다.",
+          "location": "화방",
+          "branch": "1B"
+        },
+        {
+          "id": "w_artshop_041",
+          "type": "narration",
+          "text": "소은이 펜 뚜껑을 닫아 시필대에 돌려놓는다. 옆 진열대의 종이 견본을 손끝으로 쓸어 본다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_042",
+          "type": "dialogue",
+          "text": "오빠, 이건 또 감촉이 달라요. 만져 봐요..!",
+          "speaker": "소은",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_043",
+          "type": "narration",
+          "text": "주인공이 손을 내민다. 소은이 두 사람이 함께 만져 볼 수 있게 종이 견본을 둘 사이에 펼쳐 놓는다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_044",
+          "type": "narration",
+          "text": "두 사람은 잠시 더 구경한 뒤 화방을 나선다.",
+          "location": "화방",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_045",
+          "type": "stage",
+          "text": "독립서점",
+          "location": "독립서점"
+        },
+        {
+          "id": "w_artshop_046",
+          "type": "narration",
+          "text": "독립서점 안쪽. 서점 주인이 고른 만화와 그림책이 작은 책장에 함께 진열되어 있다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_047",
+          "type": "narration",
+          "text": "책등을 훑던 소은의 손이 멈춘다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_048",
+          "type": "dialogue",
+          "text": "어, 죠죠..!",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_049",
+          "type": "narration",
+          "text": "소은이 바로 책을 꺼낸다. 표지를 보고 웃더니 익숙하게 몇 장을 넘긴다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_050",
+          "type": "dialogue",
+          "text": "너 그거 좋아해? 좀 의외인데.",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_051",
+          "type": "dialogue",
+          "text": "네. 좋아해요. 좀.. 많이요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_052",
+          "type": "dialogue",
+          "text": "어떤 게 그렇게 좋아?",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_053",
+          "type": "dialogue",
+          "text": "일단.. 멋있고요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_054",
+          "type": "dialogue",
+          "text": "일단?",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_055",
+          "type": "dialogue",
+          "text": "그것만 있는 게 아니거든요..!",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_056",
+          "type": "narration",
+          "text": "소은이 웃으며 책을 조금 들어 보인다. 주인공이 옆으로 다가오자, 표지가 잘 보이게 돌려 준다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_057",
+          "type": "dialogue",
+          "text": "싸울 때 그냥 힘만 세다고 이기는 게 아니라, 상대가 뭘 노리는지 알아내야 하거든요. 다 진 것 같은데 거기서 방법을 찾아내는 게...! 읽다가 앞을 다시 봐요. 아, 그래서 그랬구나! 하고.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_058",
+          "type": "dialogue",
+          "text": "넌 질 것 같아도 끝까지 하겠다.",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_059",
+          "type": "dialogue",
+          "text": "그럼요. 아직 해 볼 게 남았는데 왜 져요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_060",
+          "type": "narration",
+          "text": "망설임 없이 대답한 소은이 펼쳤던 책을 제자리에 꽂는다. 첫 권을 찾아 주인공에게 내민다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_061",
+          "type": "dialogue",
+          "text": "나 지금 영업당하는 거야?",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_062",
+          "type": "dialogue",
+          "text": "...조금요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_063",
+          "type": "narration",
+          "text": "주인공이 웃는다. 소은도 웃지만 내민 책은 거두지 않는다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_064",
+          "type": "dialogue",
+          "text": "처음 보는 거면 여기부터요. 읽고 나서 얘기해요. 오빠는 어땠는지도.. 듣고 싶어요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_065",
+          "type": "dialogue",
+          "text": "그럼 이거부터 좀 볼까.",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_066",
+          "type": "narration",
+          "text": "주인공이 책을 받아 든다. 소은의 시선이 그의 다른 손에 들린 사진집으로 옮겨 간다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_067",
+          "type": "dialogue",
+          "text": "아, 오빠는 뭐 골랐어요?",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_068",
+          "type": "dialogue",
+          "text": "작은 가게들 찍은 거. 들어가 보고 싶은 데가 많아서.",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_069",
+          "type": "dialogue",
+          "text": "가게요..? 오빠는 쉬는 날에도 가게 구경해요?",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_070",
+          "type": "dialogue",
+          "text": "이번엔 내가 손님이잖아.",
+          "speaker": "주인공",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_071",
+          "type": "narration",
+          "text": "소은이 작게 웃는다. 사진집의 표지를 가까이 보더니 열람석 쪽을 돌아본다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_072",
+          "type": "dialogue",
+          "text": "그럼 저쪽에 앉아서 봐요. 이것도 같이요. 오빠가 가 보고 싶은 데.. 저도 궁금해요.",
+          "speaker": "소은",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_073",
+          "type": "narration",
+          "text": "소은이 먼저 빈자리로 간다. 주인공이 두 권을 들고 따라간다.",
+          "location": "독립서점",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_074",
+          "type": "stage",
+          "text": "서점 열람석",
+          "location": "서점 열람석"
+        },
+        {
+          "id": "w_artshop_075",
+          "type": "narration",
+          "text": "두 사람이 나란히 앉는다. 주인공이 두 권의 책을 내려놓고 만화책을 펼친다. 소은이 사진집을 조금 옮겨 자리를 넓힌다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_076",
+          "type": "choice",
+          "text": "어떤 책부터 펼칠까?",
+          "location": "서점 열람석",
+          "options": [
+            {
+              "text": "소은이 좋아하는 이야기를 함께 읽기",
+              "branch": "2A"
+            },
+            {
+              "text": "주인공의 취향도 함께 구경하기",
+              "branch": "2B"
+            }
+          ]
+        },
+        {
+          "id": "w_artshop_077",
+          "type": "dialogue",
+          "text": "일단 첫 장부터.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_078",
+          "type": "narration",
+          "text": "주인공이 책을 읽기 시작한다. 소은이 책 쪽으로 몸을 기울인다. 익숙한 대목을 보다가, 주인공이 있는 쪽을 슬쩍 본다.",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_079",
+          "type": "dialogue",
+          "text": "왜?",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_080",
+          "type": "dialogue",
+          "text": "아.. 아니에요. 읽어요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_081",
+          "type": "narration",
+          "text": "주인공이 다시 책을 본다. 소은도 책으로 눈을 돌렸다가, 그가 다음 장을 넘길 때 다시 얼굴을 살핀다.",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_082",
+          "type": "dialogue",
+          "text": "책보다 내 얼굴을 더 보는 것 같은데.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_083",
+          "type": "dialogue",
+          "text": "...어떤가 궁금해서요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_084",
+          "type": "dialogue",
+          "text": "아직 한 장 봤어.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_085",
+          "type": "dialogue",
+          "text": "아..! 그럼 좀 더 봐요. 저도 처음 보는 척할게요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_086",
+          "type": "narration",
+          "text": "소은이 책으로 시선을 돌린다. 주인공이 웃으며 소은 쪽으로 책을 조금 더 기울여 준다. 소은도 나란히 페이지를 들여다본다.",
+          "location": "서점 열람석",
+          "branch": "2A"
+        },
+        {
+          "id": "w_artshop_087",
+          "type": "narration",
+          "text": "주인공이 사진집을 둘 사이로 옮기고, 가게 안쪽의 의자를 짚는다.",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_088",
+          "type": "dialogue",
+          "text": "난 여기 가 보고 싶어. 저기 앉아서 쉬면 좋겠다.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_089",
+          "type": "dialogue",
+          "text": "제일 안쪽이요..? 왜요?",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_090",
+          "type": "dialogue",
+          "text": "한 바퀴 구경하고 저기서 쉬었다가, 나가면서 또 보면 되잖아.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_091",
+          "type": "dialogue",
+          "text": "그러면 나가는 데도 한참 걸리겠네요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_092",
+          "type": "dialogue",
+          "text": "네가 그 책 다 볼 때쯤 나가겠지.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_093",
+          "type": "narration",
+          "text": "소은이 옆에 놓인 만화책의 두께를 확인한다. 주인공을 슬쩍 본다.",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_094",
+          "type": "dialogue",
+          "text": "..그럼 오래 걸릴 텐데요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_095",
+          "type": "dialogue",
+          "text": "나도 아직 여기 못 봤잖아.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_096",
+          "type": "narration",
+          "text": "주인공이 다음 장을 편다. 소은이 사진을 가까이 들여다보다 한 곳을 짚는다.",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_097",
+          "type": "dialogue",
+          "text": "아, 여긴..! 잠깐만요. 이쪽도 보고 넘겨요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": "2B"
+        },
+        {
+          "id": "w_artshop_098",
+          "type": "narration",
+          "text": "두 사람은 다른 책도 펼쳐 본다. 소은이 만화 이야기를 덧붙이고, 주인공은 사진 속에서 들어가 보고 싶은 가게를 짚는다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_099",
+          "type": "narration",
+          "text": "주인공이 책장을 넘기려다 소은이 아직 읽고 있는 것을 보고 손을 멈춘다. 두 사람은 그 페이지를 잠시 더 본다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_100",
+          "type": "narration",
+          "text": "조금 뒤 주인공이 책장 쪽을 본다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_101",
+          "type": "dialogue",
+          "text": "나 저쪽도 좀 볼게. 아까 눈에 들어온 게 있어서.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_102",
+          "type": "dialogue",
+          "text": "네. 전 여기 조금만 더 볼래요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_103",
+          "type": "narration",
+          "text": "주인공이 책장 앞에 선다. 작은 책등의 제목을 읽으려고 고개를 기울인다. 책 한 권을 꺼내 펼쳤다가, 다른 책도 꺼내 비교한다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_104",
+          "type": "narration",
+          "text": "소은이 그 모습을 보다가 읽던 책을 덮는다. 작은 스케치북과 펜을 꺼내 선을 긋기 시작한다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_105",
+          "type": "narration",
+          "text": "주인공이 다른 진열대로 옮기다가 소은을 돌아본다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_106",
+          "type": "dialogue",
+          "text": "뭐 그리고 있어?",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_107",
+          "type": "dialogue",
+          "text": "아.. 지금 그려 두고 싶은 게 있어서요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_108",
+          "type": "dialogue",
+          "text": "다 보고 나면 나도 보여줘.",
+          "speaker": "주인공",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_109",
+          "type": "dialogue",
+          "text": "..네. 천천히 보고 와요.",
+          "speaker": "소은",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_110",
+          "type": "narration",
+          "text": "주인공이 다시 책장 쪽으로 간다. 소은은 펜을 멈추고 그쪽을 한 번 더 본 뒤 선을 잇는다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_111",
+          "type": "narration",
+          "text": "주인공이 책 한 권을 더 들고 돌아올 때쯤, 소은이 스케치북을 덮는다. 두 사람은 그 책도 함께 본 뒤, 꺼냈던 책들을 제자리에 돌려놓고 서점을 나선다.",
+          "location": "서점 열람석",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_112",
+          "type": "stage",
+          "text": "귀갓길",
+          "location": "귀갓길"
+        },
+        {
+          "id": "w_artshop_113",
+          "type": "narration",
+          "text": "서점을 나와 돌아가는 길.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_114",
+          "type": "narration",
+          "text": "소은이 가방을 열었다가 다시 닫는다. 몇 걸음 더 걷다가 주인공을 부른다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_115",
+          "type": "dialogue",
+          "text": "오빠, 저..",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_116",
+          "type": "dialogue",
+          "text": "응?",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_117",
+          "type": "narration",
+          "text": "소은이 스케치북에서 작은 종이 한 장을 꺼낸다. 자기 쪽으로 한 번 보았다가 주인공에게 돌려 내민다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_118",
+          "type": "narration",
+          "text": "책을 고르던 주인공이 그려져 있다. 제목을 읽으려고 기울인 고개, 책을 받치고 있는 손.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_119",
+          "type": "dialogue",
+          "text": "이거.. 받아 줄래요? 아까 그린 건데...",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_120",
+          "type": "dialogue",
+          "text": "나 그린 거였어?",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_121",
+          "type": "dialogue",
+          "text": "네. ...오빠 주려고 그렸어요.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_122",
+          "type": "narration",
+          "text": "주인공이 그림을 받아 들여다본다. 소은의 손이 종이 가장자리에서 천천히 떨어진다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_123",
+          "type": "narration",
+          "text": "주인공은 그림 속 자세와 자기 손을 번갈아 보다가 웃는다. 그림에서 눈을 들어 소은을 본다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_124",
+          "type": "dialogue",
+          "text": "내가 책 고를 때 이런 얼굴이구나. 고마워.",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_125",
+          "type": "dialogue",
+          "text": "..네.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_126",
+          "type": "dialogue",
+          "text": "다음엔 좀 멋있게 서 있어야겠다.",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_127",
+          "type": "dialogue",
+          "text": "아, 아니..! 아까 그게 좋았어요.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_128",
+          "type": "narration",
+          "text": "소은이 말을 멈춘다. 종이가 있던 손을 한 번 모았다가 편다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_129",
+          "type": "dialogue",
+          "text": "책 고르던 모습이요... 그려 두고 싶어서.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_130",
+          "type": "dialogue",
+          "text": "그럼 더 잘 가지고 있어야겠다.",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_131",
+          "type": "narration",
+          "text": "주인공이 그림을 한 번 더 보고, 접지 않은 채 가방 안쪽에 넣는다. 소은은 그 모습을 보다가 주인공과 나란히 선다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_132",
+          "type": "dialogue",
+          "text": "그럼 다음엔.. 오빠가 골라요.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_133",
+          "type": "dialogue",
+          "text": "어디 갈지?",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_134",
+          "type": "dialogue",
+          "text": "네. 저도 따라가 볼래요. ...오빠가 뭐 보는 걸 좋아하는지도 궁금해서요.",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_135",
+          "type": "dialogue",
+          "text": "오래 걸려도 돼?",
+          "speaker": "주인공",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_136",
+          "type": "narration",
+          "text": "소은이 주인공의 가방을 잠깐 본다. 곧 눈을 맞추고 웃는다.",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_137",
+          "type": "dialogue",
+          "text": "네. 저도 같이 볼 건데요..!",
+          "speaker": "소은",
+          "location": "귀갓길",
+          "branch": ""
+        },
+        {
+          "id": "w_artshop_138",
+          "type": "narration",
+          "text": "두 사람이 나란히 걷기 시작한다.",
+          "location": "귀갓길",
+          "branch": ""
+        }
+      ],
+      "music": "ArtDate"
+    },
+    {
+      "id": "w_campus",
+      "activityId": "w_campus",
+      "title": "잔디밭에서 한 약속",
+      "nodes": [
+        {
+          "id": "w_campus_000",
+          "type": "narration",
+          "text": "소은은 동아리 모집 포스터가 빼곡한 게시판 앞에서 발을 멈췄다.",
+          "speaker": "",
+          "location": "대학교"
+        },
+        {
+          "id": "w_campus_001",
+          "type": "dialogue",
+          "text": "오빠, 저기요. 같이 그림 그리는 동아리도 있었네요. 이런 데서 친구들이랑 작업했으면 어땠을까요?",
+          "speaker": "소은",
+          "location": "대학교"
+        },
+        {
+          "id": "w_campus_002",
+          "type": "narration",
+          "text": "지나가던 사람이 소은의 목소리를 알아듣고 활동명을 불렀다. 소은이 굳자 나는 양해를 구하고 함께 자리를 옮겼다.",
+          "speaker": "",
+          "location": "대학교"
+        },
+        {
+          "id": "w_campus_003",
+          "type": "dialogue",
+          "text": "방송 밖에서 제 이름을 들을 줄은 몰랐어요. 혼자였으면 무슨 말을 했을지도 모르겠고요.",
+          "speaker": "소은",
+          "location": "대학교 잔디밭"
+        },
+        {
+          "id": "w_campus_004",
+          "type": "dialogue",
+          "text": "괜찮아. 얘기는 나중에 해도 돼. 여기 좀 더 있다 갈까?",
+          "speaker": "주인공",
+          "location": "대학교 잔디밭"
+        },
+        {
+          "id": "w_campus_005",
+          "type": "narration",
+          "text": "잔디밭에 나란히 누웠지만 교정의 불빛에 가려 별은 몇 개 보이지 않았다.",
+          "speaker": "",
+          "location": "대학교 잔디밭"
+        },
+        {
+          "id": "w_campus_006",
+          "type": "dialogue",
+          "text": "다음에는 별 잘 보이는 데 같이 가요. 천문대면 좀 더 보이겠죠?",
+          "speaker": "소은",
+          "location": "대학교 잔디밭"
+        },
+        {
+          "id": "w_campus_007",
+          "type": "dialogue",
+          "text": "그래. 약속.",
+          "speaker": "주인공",
+          "location": "대학교 잔디밭"
+        }
+      ],
+      "minimumAffinity": 40
+    },
+    {
+      "id": "w_observatory",
+      "activityId": "w_observatory",
+      "title": "별이 잘 보이는 곳",
+      "nodes": [
+        {
+          "id": "w_observatory_000",
+          "type": "narration",
+          "text": "망원경에서 물러난 소은이 밤하늘을 올려다봤다. 교정에서는 보이지 않던 별들이 눈에 들어왔다.",
+          "speaker": "",
+          "location": "천문대",
+          "result": ""
+        },
+        {
+          "id": "w_observatory_001",
+          "type": "dialogue",
+          "text": "회사에서 그룹으로 방송하자는 제안이 왔어요. 받아들이면 서울에서 지내야 할 것 같아요.",
+          "speaker": "소은",
+          "location": "천문대",
+          "result": ""
+        },
+        {
+          "id": "w_observatory_002",
+          "type": "dialogue",
+          "text": "그런데 요즘은 여기서 계속 지내고 싶다는 생각도 들어요.",
+          "speaker": "소은",
+          "location": "천문대",
+          "result": ""
+        },
+        {
+          "id": "w_observatory_003",
+          "type": "dialogue",
+          "text": "회사에 가면 전부 괜찮아지는 건 아니겠죠. 그래도 무슨 일이 생겼을 때 혼자 결정하지는 않아도 되니까요.",
+          "speaker": "소은",
+          "location": "천문대",
+          "result": ""
+        },
+        {
+          "id": "w_observatory_new_7",
+          "type": "narration",
+          "text": "소은의 말을 다시 떠올렸다. 내가 꾸준히 도울 수 있는 일이 무엇인지 적어 보았다.",
+          "location": "떡방앗간 · 다음 날",
+          "speaker": ""
+        },
+        {
+          "id": "w_observatory_new_8",
+          "type": "dialogue",
+          "text": "서울에서 하고 싶은 일이 있다는 거 알아. 어떤 선택이든 네가 정하는 거고.",
+          "location": "떡방앗간 · 저녁",
+          "speaker": "주인공"
+        },
+        {
+          "id": "w_observatory_new_11",
+          "type": "dialogue",
+          "text": "여기 남는다면 일정 정리랑 급한 연락을 같이 살피는 일부터 도울 수 있어.",
+          "location": "떡방앗간 · 저녁",
+          "speaker": "주인공"
+        },
+        {
+          "id": "w_observatory_new_12",
+          "type": "dialogue",
+          "text": "나도 네가 여기 남았으면 좋겠어. 그런데 남겨놓고 다시 혼자 버티게 하지는 않을 거야. 내가 할 수 있는 일부터 같이 할게.",
+          "location": "떡방앗간 · 저녁",
+          "speaker": "주인공"
+        },
+        {
+          "id": "w_observatory_new_13",
+          "type": "dialogue",
+          "text": "고마워요. 오늘은 제 생각을 좀 정리하고 싶어요. 내일 별 잘 보이는 곳에서 얘기해도 돼요?",
+          "location": "떡방앗간 · 저녁",
+          "speaker": "소은"
+        },
+        {
+          "id": "w_observatory_new_14",
+          "type": "narration",
+          "text": "하루 뒤, 동네에서 별이 가장 잘 보이는 언덕에서 소은을 만났다.",
+          "location": "동네 언덕 · 그다음 날",
+          "speaker": ""
+        },
+        {
+          "id": "w_observatory_new_15",
+          "type": "dialogue",
+          "text": "저는 이번에 서울에 가 볼래요. 동료들과 해 보고 싶은 일이 생겼거든요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "seoul"
+        },
+        {
+          "id": "w_observatory_new_16",
+          "type": "dialogue",
+          "text": "그리고 나, 너 좋아해.",
+          "location": "동네 언덕",
+          "speaker": "주인공",
+          "result": "seoul"
+        },
+        {
+          "id": "w_observatory_new_17",
+          "type": "dialogue",
+          "text": "좋아해 줘서 고마워요. 그 마음은 오래 기억할게요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "seoul"
+        },
+        {
+          "id": "w_observatory_new_18",
+          "type": "narration",
+          "text": "소은은 그룹 활동을 위해 서울로 떠났다. 마지막 밤에 함께 올려다본 별은 오래 기억에 남았다.",
+          "location": "동네 언덕",
+          "speaker": "",
+          "result": "seoul"
+        },
+        {
+          "id": "w_observatory_new_19",
+          "type": "dialogue",
+          "text": "저, 여기서 제 방송을 계속해 보려고요. 다음에 별 보러 갈 때도 같이 가요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "together"
+        },
+        {
+          "id": "w_observatory_new_20",
+          "type": "dialogue",
+          "text": "그리고 나, 너 좋아해.",
+          "location": "동네 언덕",
+          "speaker": "주인공",
+          "result": "together"
+        },
+        {
+          "id": "w_observatory_new_21",
+          "type": "dialogue",
+          "text": "저도 좋아해요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "together"
+        },
+        {
+          "id": "w_observatory_new_22",
+          "type": "dialogue",
+          "text": "저, 여기서 제 방송을 계속해 보려고요. 오빠랑 같이 해 보고 싶은 일이 많아요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "promise"
+        },
+        {
+          "id": "w_observatory_new_23",
+          "type": "dialogue",
+          "text": "그리고 나, 너 좋아해.",
+          "location": "동네 언덕",
+          "speaker": "주인공",
+          "result": "promise"
+        },
+        {
+          "id": "w_observatory_new_24",
+          "type": "dialogue",
+          "text": "저도 좋아해요. 오래전부터요.",
+          "location": "동네 언덕",
+          "speaker": "소은",
+          "result": "promise"
+        },
+        {
+          "id": "w_observatory_new_25",
+          "type": "narration",
+          "text": "소은이 내 손을 잡았다. 우리는 손을 놓지 않은 채, 처음엔 보이지 않았던 별들을 하나씩 짚어 봤다.",
+          "location": "동네 언덕",
+          "speaker": "",
+          "result": "promise"
+        }
+      ],
+      "minimumAffinity": 55,
+      "requiresActivity": "w_campus",
+      "ending": true,
+      "revision": 2,
+      "legacyCursors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        9,
+        9,
+        9,
+        9,
+        9,
+        21
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19095fe2460f4adc9f892a39b82b6ba3, type: 3}
+  m_Name: LiquidGlassPresets
+  m_EditorClassIdentifier: Assembly-CSharp::TteokBangatgan.Phone.LiquidGlassPreset
+  Clear:
+    Tint: {r: .96, g: .96, b: .93, a: 1}
+    Opacity: .94
+    TintMix: .055
+    Blur: 2.5
+    Refraction: 24
+    EdgeThickness: 12
+    Highlight: .20
+    Shadow: 0
+    CornerRadius: 44
+    Interaction: .52
+  Regular:
+    Tint: {r: .99, g: .96, b: .89, a: 1}
+    Opacity: .96
+    TintMix: .18
+    Blur: 7
+    Refraction: 17
+    EdgeThickness: 10
+    Highlight: .28
+    Shadow: .025
+    CornerRadius: 26
+    Interaction: .5
+  Tinted:
+    Tint: {r: .30, g: .19, b: .14, a: 1}
+    Opacity: 1
+    TintMix: .68
+    Blur: 4
+    Refraction: 22
+    EdgeThickness: 11
+    Highlight: .18
+    Shadow: 0
+    CornerRadius: 26
+    Interaction: .5
+  Solid:
+    Tint: {r: .99, g: .96, b: .89, a: 1}
+    Opacity: 1
+    TintMix: 1
+    Blur: 0
+    Refraction: 0
+    EdgeThickness: 0
+    Highlight: 0
+    Shadow: 0
+    CornerRadius: 22
+    Interaction: 0

@@ -1,0 +1,123 @@
+{
+  "startMoney": 100000,
+  "reputation": 0,
+  "demoHeroineId": "soeun",
+  "heroines": [
+    {
+      "id": "seokyung",
+      "name": "윤서경",
+      "role": "동네 누나 · 7급 공무원",
+      "color": "#4E6E9E",
+      "initial": "서",
+      "affinity": 42,
+      "weekendActivities": [
+        { "id": "w_bike", "name": "봄꽃길 자전거 나들이", "cost": 30000 },
+        { "id": "w_pottery", "name": "도자기 공방", "cost": 80000 },
+        { "id": "w_baseball", "name": "광역시 야구장", "cost": 100000 },
+        { "id": "w_clothes", "name": "옷 고르기 + 저녁 식사", "cost": 180000 },
+        { "id": "w_drivein", "name": "자동차영화관", "cost": 90000 }
+      ]
+    },
+    {
+      "id": "chaerin",
+      "name": "한채린",
+      "role": "동갑 소꿉친구 · 마케팅 전공",
+      "color": "#D2795A",
+      "initial": "채",
+      "affinity": 38,
+      "weekendActivities": [
+        { "id": "w_strawberry", "name": "딸기 농장 + 피크닉", "cost": 60000 },
+        { "id": "w_uniform", "name": "교복 대여 놀이공원", "cost": 180000 },
+        { "id": "w_shopping", "name": "쇼핑 + 스타일링", "cost": 200000 },
+        { "id": "w_sea", "name": "근교 바다 당일치기", "cost": 100000 }
+      ]
+    },
+    {
+      "id": "soeun",
+      "name": "임소은",
+      "role": "옆집 동생 · 버튜버",
+      "color": "#8A7BC8",
+      "initial": "소",
+      "affinity": 55,
+      "weekendActivities": [
+        { "id": "w_artshop", "name": "화방 + 독립서점", "cost": 40000 },
+        { "id": "w_aquarium", "name": "수족관", "cost": 90000 },
+        { "id": "w_gameroom", "name": "예약제 게임룸", "cost": 70000 },
+        { "id": "w_photo", "name": "콘셉트 사진 촬영", "cost": 150000 },
+        { "id": "w_campus", "name": "모교 방문", "cost": 0 },
+        { "id": "w_observatory", "name": "천문대 + 별 관측", "cost": 80000 }
+      ]
+    }
+  ],
+  "commonWeekend": [
+    { "id": "w_waterpark", "name": "최상 호감도 워터파크", "cost": 250000 }
+  ],
+  "weekdayActivities": [
+    { "id": "d_walk", "name": "산책", "cost": 0 },
+    { "id": "d_beer", "name": "간단한 맥주", "cost": 25000 },
+    { "id": "d_movie", "name": "영화", "cost": 40000 },
+    { "id": "d_karaoke", "name": "노래방", "cost": 10000 }
+  ],
+  "threads": [
+    {
+      "heroineId": "soeun",
+      "time": "오후 6:43",
+      "unread": 2,
+      "messages": [
+        { "from": "me", "text": "오늘 일 끝났어?" },
+        { "from": "her", "text": "네. 방금 끝났어요." },
+        { "from": "her", "text": "오빠도 끝났어요?" },
+        { "from": "me", "text": "응. 혹시 시간있으면 영화 볼래?" },
+        { "from": "her", "text": "네 좋아요!" },
+        { "from": "her", "text": "뭐 볼까요?" },
+        { "from": "me", "text": "네가 전에 얘기한 애니 극장판 걸려 있네. 이거 볼까?" },
+        { "from": "her", "text": "그거 아직 해요?" },
+        { "from": "her", "text": "어느 영화관이에요?" },
+        { "from": "me", "text": "역 앞. 일곱 시 거 있네." },
+        { "from": "her", "text": "헉 저 그거 완전 보고 싶었어요!" },
+        { "from": "her", "text": "잠깐만요. 시간 볼게요…" },
+        { "from": "her", "text": "네 돼요." },
+        { "from": "her", "text": "저 먼저 가 있을까요?" },
+        { "from": "me", "text": "천천히 나와. 아직 시간 많아." },
+        { "from": "her", "text": "오빠 TV판 안 봤죠?" },
+        { "from": "her", "text": "이번 건 따로 봐도 괜찮아요." },
+        { "from": "me", "text": "그럼 이걸로 예매한다." },
+        { "from": "her", "text": "네!" }
+      ],
+      "replies": [
+        { "label": "잘 보고 들어갈게", "text": "잘 보고 들어갈게" },
+        { "label": "다음에 또 보자", "text": "다음에 또 보자" }
+      ]
+    },
+    {
+      "heroineId": "seokyung",
+      "time": "오전 9:12",
+      "unread": 1,
+      "messages": [
+        { "from": "her", "text": "위생검사 서류 다 정리했어." },
+        { "from": "her", "text": "내일 오전에 들를게." },
+        { "from": "me", "text": "네, 누나. 기다릴게요." },
+        { "from": "her", "text": "인절미 좀 남겨둬." }
+      ],
+      "replies": [
+        { "label": "넉넉히 준비할게요", "text": "넉넉히 준비할게요" },
+        { "label": "조심히 오세요", "text": "조심히 오세요" }
+      ]
+    },
+    {
+      "heroineId": "chaerin",
+      "time": "오전 11:05",
+      "unread": 0,
+      "messages": [
+        { "from": "her", "text": "야, 나 기름 좀 맡길 거 있어." },
+        { "from": "her", "text": "내일 갈게~" },
+        { "from": "me", "text": "또? 지난번 것도 아직 있는데." },
+        { "from": "her", "text": "그건 선물이야. 챙겨." }
+      ],
+      "replies": [
+        { "label": "알겠어, 기다릴게", "text": "알겠어, 기다릴게" },
+        { "label": "또 맡기면 돈 받는다?", "text": "또 맡기면 돈 받는다?" }
+      ]
+    }
+  ]
+}
