@@ -28,6 +28,17 @@ namespace TteokBangatgan.Phone.Games
 
         public bool RestartPressed { get; private set; }
         public bool ExitPressed { get; private set; }
+        public bool NewPressed { get; private set; }
+        public bool SkiMode { get; set; }
+        public int DirectionX => LeftHeld ? -1 : RightHeld ? 1 : 0;
+        public int DirectionY => UpHeld ? -1 : DownHeld ? 1 : 0;
+        bool _queuedNew;
+        public void TriggerNew() => _queuedNew = true;
+        public void SetTouchDirection(int dx, int dy)
+        {
+            _touchLeft = dx < 0; _touchRight = dx > 0;
+            _touchUp = dy < 0; _touchDown = dy > 0;
+        }
 
         bool _queuedRestart;
         bool _queuedExit;
@@ -51,6 +62,7 @@ namespace TteokBangatgan.Phone.Games
             _touchLeft = _touchRight = _touchUp = _touchDown = false;
             ActionDown = ActionUp = RestartPressed = ExitPressed = false;
             _queuedRestart = _queuedExit = false;
+            _queuedNew = NewPressed = false;
         }
 
         /// <summary>프레임당 1회 호출해 키보드 + 터치 상태를 폴링하고 엣지 이벤트를 갱신한다.</summary>
@@ -58,6 +70,8 @@ namespace TteokBangatgan.Phone.Games
         {
             RestartPressed = _queuedRestart;
             ExitPressed = _queuedExit;
+            NewPressed = _queuedNew;
+            _queuedNew = false;
             _queuedRestart = false;
             _queuedExit = false;
 
@@ -70,7 +84,10 @@ namespace TteokBangatgan.Phone.Games
                 _kbDown = Input.GetKey(KeyCode.DownArrow) || Input.GetKey(KeyCode.S);
 
                 if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
-                    RestartPressed = true;
+                {
+                    if (SkiMode) NewPressed = true;
+                    else RestartPressed = true;
+                }
                 if (Input.GetKeyDown(KeyCode.Escape))
                     ExitPressed = true;
             }

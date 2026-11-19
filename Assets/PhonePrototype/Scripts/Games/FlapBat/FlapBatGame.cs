@@ -50,6 +50,8 @@ namespace TteokBangatgan.Phone.Games.FlapBat
         public double DeltaPhase => _deltaPhase;
         public double ElapsedSeconds => (_gameTf > 0.0 ? _gameTf : _tS) - _gameT0;
         public double BestScore => _bestScore;
+        public int BugInitialX(int i) => _bugsX[i];
+        public int BugInitialY(int i) => _bugsY[i];
 
         // 원본 전역 상태 변수 (FlapBat.HC:34-45)
         bool _flapDown;
@@ -82,13 +84,17 @@ namespace TteokBangatgan.Phone.Games.FlapBat
         // 1000Hz (Sleep(1)) 고정 틱 누적기 및 시뮬레이션 시계(tS)
         double _tS;
         double _tickAccum;
-        readonly System.Random _rng;
+        readonly TempleRandom _rng;
+        readonly double _initialTime;
         bool _songSuspended;
 
-        public FlapBatGame(int? seed = null)
+        public FlapBatGame(int? seed = null, double? clockStart = null)
         {
             Canvas = new TempleCanvas(WindowWidth, WindowHeight);
-            _rng = seed.HasValue ? new System.Random(seed.Value) : new System.Random();
+            _rng = new TempleRandom(seed.HasValue ? unchecked((ulong)seed.Value) : (ulong)DateTime.UtcNow.Ticks);
+            // HolyC tS is system uptime, not time since Init. flap_time=0 must
+            // therefore give the first key press full lift after the OS boots.
+            _initialTime = clockStart ?? Math.Max(1.0, Time.realtimeSinceStartupAsDouble);
             LoadBestScore();
         }
 
@@ -114,7 +120,7 @@ namespace TteokBangatgan.Phone.Games.FlapBat
         public void StartGame(TempleAudioAdapter audio)
         {
             WantsExit = false;
-            _tS = 0.0;
+            _tS = _initialTime;
             _tickAccum = 0.0;
 
             if (audio != null)
@@ -125,7 +131,9 @@ namespace TteokBangatgan.Phone.Games.FlapBat
 
             // FlapBat.HC:219 PopUpOk("Use $$GREEN$$<SPACE>$$FG$$ to flap.\nHold down to glide.");
             ShowingIntroPopup = true;
-            InitState(audio, startSong: false);
+            // The original calls Init only AFTER PopUpOk returns. Preparing a
+            // hidden round here would consume an entire extra set of randoms.
+            _bugCnt = BUGS_NUM;
             Render();
         }
 
@@ -151,9 +159,9 @@ namespace TteokBangatgan.Phone.Games.FlapBat
             for (int i = 0; i < BUGS_NUM; i++)
             {
                 _bugsDead[i] = false;
-                _bugsX[i] = _rng.Next(0, 65536); // RandU16
-                _bugsY[i] = _rng.Next(0, 65536); // RandU16
-                _bugsGlowPhase[i] = GLOW_PERIOD * _rng.NextDouble();
+                _bugsX[i] = _rng.U16();
+                _bugsY[i] = _rng.U16();
+                _bugsGlowPhase[i] = GLOW_PERIOD * _rng.Uniform();
             }
 
             _flapTime = 0.0;
@@ -181,6 +189,7 @@ namespace TteokBangatgan.Phone.Games.FlapBat
 
             if (ShowingIntroPopup)
             {
+                _tS += Math.Max(0.0, dt);
                 if (input.ActionDown || input.RestartPressed)
                     DismissIntroPopup(audio);
                 return;
@@ -196,20 +205,20 @@ namespace TteokBangatgan.Phone.Games.FlapBat
             if (input.ActionDown) _flapDown = true;
             if (input.ActionUp) _flapUp = true;
 
-            // 프레임 드롭 시 폭주 방지 (최대 0.1초 = 100ms)
-            double clampedDt = Math.Min(Math.Max(dt, 0.0), 0.1);
-            _tickAccum += clampedDt;
+            // Keep elapsed simulation time across slow render frames.
+            double elapsed = Math.Max(dt, 0.0);
+            _tickAccum += elapsed;
 
             // AnimateTask: 1ms 고정 틱 (Sleep(1), JIFFY_FREQ = 1000Hz)
             const double TickSec = 0.001;
-            while (_tickAccum >= TickSec)
+            while (_tickAccum + 1e-12 >= TickSec)
             {
                 _tickAccum -= TickSec;
                 _tS += TickSec;
                 StepAnimateTick(audio);
             }
 
-            audio?.Tick(clampedDt);
+            audio?.Tick(elapsed);
         }
 
         // FlapBat.HC:175-196 AnimateTask 1회 반복 (1ms)
@@ -250,7 +259,7 @@ namespace TteokBangatgan.Phone.Games.FlapBat
 
             if (_eatTimeout > 0.0 && _eatTimeout - _tS < 0.75 * EAT_TIME)
             {
-                if (_songSuspended && _gameTf == 0.0)
+                if (_songSuspended)
                 {
                     _songSuspended = false;
                     audio?.SetSongSuspended(false);
@@ -306,6 +315,12 @@ namespace TteokBangatgan.Phone.Games.FlapBat
         // FlapBat.HC:47-106 DrawIt
         public void Render()
         {
+            if (ShowingIntroPopup)
+            {
+                Canvas.Fill(TemplePalette.WHITE);
+                DrawIntroPopup();
+                return;
+            }
             // Fs->text_attr = LTGRAY<<4 + WHITE -> 배경색 LTGRAY (7)
             Canvas.Fill(TemplePalette.LTGRAY);
             Canvas.Thick = 1;
@@ -387,9 +402,6 @@ namespace TteokBangatgan.Phone.Games.FlapBat
                 pct, displayTime - _gameT0, _bestScore);
             Canvas.Print(0, 0, hud);
 
-            // 시작 안내 팝업 (FlapBat.HC:219 PopUpOk)
-            if (ShowingIntroPopup)
-                DrawIntroPopup();
         }
 
         void DrawIntroPopup()

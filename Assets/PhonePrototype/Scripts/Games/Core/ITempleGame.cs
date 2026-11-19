@@ -5,7 +5,8 @@ namespace TteokBangatgan.Phone.Games
     public enum GameControlProfile
     {
         SingleAction,   // FlapBat: Space(Flap/Glide) + Enter(Restart) + Esc(Exit)
-        DirectionalBomb // BomberGolf 등 향후 방향키 + 액션용
+        DirectionalBomb,
+        Ski
     }
 
     public sealed class GameDescriptor

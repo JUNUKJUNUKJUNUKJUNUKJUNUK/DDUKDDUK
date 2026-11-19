@@ -1,0 +1,27 @@
+[
+  {
+    "file": "BlackDiamond.HC",
+    "url": "https://raw.githubusercontent.com/tinkeros/TinkerOS/main/Demo/Games/BlackDiamond.HC",
+    "sha256": "4eb4147d74624ea3c08e99faf58c2eaffebc792540c9a3968a6cb8925f10efbb"
+  },
+  {
+    "file": "FlapBat.HC",
+    "url": "https://raw.githubusercontent.com/tinkeros/TinkerOS/main/Demo/Games/FlapBat.HC",
+    "sha256": "ec67a053bdf15d5affbd95c8c6272fd421213e495b197077083b210445b4d53e"
+  },
+  {
+    "file": "BomberGolf.HC",
+    "url": "https://raw.githubusercontent.com/tinkeros/TinkerOS/main/Demo/Games/BomberGolf.HC",
+    "sha256": "399ca4b634785f28139e69eddb69d8042ddf389d2522a762d329b79b10e14ef1"
+  },
+  {
+    "file": "Varoom.HC",
+    "url": "https://raw.githubusercontent.com/tinkeros/TinkerOS/main/Demo/Games/Varoom.HC",
+    "sha256": "8388a00539d4d461f4680f5b6d6e2a607def7d2063ea6cbbe5317e619e12df94"
+  },
+  {
+    "file": "CastleFrankenstein.HC",
+    "url": "https://raw.githubusercontent.com/tinkeros/TinkerOS/main/Demo/Games/CastleFrankenstein.HC",
+    "sha256": "f158f2412df4c60f63e25dd89e64b37ead7fb09ef946b418e0561074e20a8266"
+  }
+]

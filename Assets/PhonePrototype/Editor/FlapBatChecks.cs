@@ -27,6 +27,7 @@ namespace TteokBangatgan.Phone.EditorTools
             try
             {
                 VerifyOriginalSpecsAndLogic(outDir);
+                VerifyFrameCadence();
                 VerifySmartphoneAppAndLauncher(outDir);
                 Debug.Log("[FlapBatChecks] PASS: all logic, physics, sprites, collisions, completion, restart, and phone launcher checks passed -> " + outDir);
             }
@@ -36,6 +37,29 @@ namespace TteokBangatgan.Phone.EditorTools
                 if (Application.isBatchMode) EditorApplication.Exit(1);
                 throw;
             }
+        }
+
+        static void VerifyFrameCadence()
+        {
+            var slow = new FlapBatGame(1, 1000);
+            var fast = new FlapBatGame(1, 1000);
+            slow.StartGame(null); fast.StartGame(null);
+            slow.DismissIntroPopup(null); fast.DismissIntroPopup(null);
+            Require(fast.BugInitialX(0) == 0x007c && fast.BugInitialY(0) == 0x5b80,
+                "first bug uses the official Seed(1) sequence without a hidden extra Init");
+            var input = new GameInputAdapter();
+            input.PollFrame(false);
+            slow.Step(.25, input, null);
+            for (int i = 0; i < 25; i++) fast.Step(.01, input, null);
+            Require(Math.Abs(slow.BatY - fast.BatY) < 1e-8,
+                "a slow render frame retains all 1ms physics ticks");
+            Require(slow.BugsRemaining == fast.BugsRemaining,
+                "seeded bug capture agrees across render cadences");
+            input.SetTouchAction(true); input.PollFrame(false);
+            slow.Step(.001, input, null);
+            Require(slow.DeltaPhase < -.0049,
+                "first flap uses system uptime rather than a reset zero clock");
+            slow.Shutdown(null); fast.Shutdown(null);
         }
 
         static void VerifyOriginalSpecsAndLogic(string outDir)

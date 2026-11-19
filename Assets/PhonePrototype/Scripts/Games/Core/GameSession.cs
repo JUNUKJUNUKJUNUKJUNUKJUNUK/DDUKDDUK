@@ -26,6 +26,8 @@ namespace TteokBangatgan.Phone.Games
         Texture2D _frameTexture;
         RawImage _screenImage;
         bool _closed;
+        RectTransform _pixelArea;
+        Canvas _canvas;
 
         public ITempleGame Game => _game;
         public GameInputAdapter InputAdapter => _input;
@@ -45,6 +47,7 @@ namespace TteokBangatgan.Phone.Games
             _shell = shell;
             _onClosed = onClosed;
             _input = new GameInputAdapter();
+            _input.SkiMode = game.ControlProfile == GameControlProfile.Ski;
             _input.ResetAll();
 
             _audio = gameObject.AddComponent<TempleAudioAdapter>();
@@ -71,14 +74,20 @@ namespace TteokBangatgan.Phone.Games
                 typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
             canvasGo.transform.SetParent(transform, false);
 
-            var canvas = canvasGo.GetComponent<Canvas>();
+            var canvas = _canvas = canvasGo.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
             canvas.sortingOrder = 300;
 
             var scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            scaler.referenceResolution = new Vector2(RefW, RefH);
+            bool landscape = _game.ControlProfile == GameControlProfile.Ski;
+            scaler.referenceResolution = landscape ? new Vector2(1920, 1080) : new Vector2(RefW, RefH);
             scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
+            if (landscape)
+            {
+                scaler.uiScaleMode = CanvasScaler.ScaleMode.ConstantPixelSize;
+                scaler.scaleFactor = 1;
+            }
 
             var root = (RectTransform)canvasGo.transform;
 
@@ -91,9 +100,10 @@ namespace TteokBangatgan.Phone.Games
             var shellBox = UiFactory.Panel(root, "PhoneGameContainer", new Color(0.10f, 0.10f, 0.11f, 1f), true, 48);
             var boxRt = shellBox.rectTransform;
             boxRt.anchorMin = boxRt.anchorMax = boxRt.pivot = new Vector2(0.5f, 0.5f);
-            boxRt.sizeDelta = new Vector2(PhoneW - 24f, PhoneH - 24f);
+            boxRt.sizeDelta = landscape ? new Vector2(1840, 1000) : new Vector2(PhoneW - 24f, PhoneH - 24f);
             boxRt.anchoredPosition = Vector2.zero;
             shellBox.raycastTarget = true;
+            if (landscape) UiFactory.Stretch(boxRt, 24, 24, 24, 24);
 
             // 1) 상단 바 (게임명 · 재시작 · 종료) — 원본 게임 영역 밖
             var topBar = UiFactory.Rect("TopBar", boxRt);
@@ -126,15 +136,19 @@ namespace TteokBangatgan.Phone.Games
             // 2) 원본 게임 화면 영역 (순수 픽셀, Point 필터링, 비율 320:232 엄격 유지, 효과 0)
             var screenBezel = UiFactory.Panel(boxRt, "GameViewportBezel", Color.black);
             var bezelRt = screenBezel.rectTransform;
-            bezelRt.anchorMin = new Vector2(0f, 0.42f);
+            bezelRt.anchorMin = new Vector2(0f, landscape ? .13f : .42f);
             bezelRt.anchorMax = new Vector2(1f, 1f);
             bezelRt.offsetMin = new Vector2(24f, 16f);
             bezelRt.offsetMax = new Vector2(-24f, -136f);
 
             var screenHolder = UiFactory.Rect("NativePixelScreen", bezelRt);
-            var fitter = screenHolder.gameObject.AddComponent<AspectRatioFitter>();
-            fitter.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
-            fitter.aspectRatio = (float)_game.NativeWidth / _game.NativeHeight;
+            if (landscape) _pixelArea = bezelRt;
+            else
+            {
+                var fitter = screenHolder.gameObject.AddComponent<AspectRatioFitter>();
+                fitter.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
+                fitter.aspectRatio = (float)_game.NativeWidth / _game.NativeHeight;
+            }
 
             _screenImage = screenHolder.gameObject.AddComponent<RawImage>();
             _screenImage.texture = _frameTexture;
@@ -151,8 +165,8 @@ namespace TteokBangatgan.Phone.Games
             // 3) 하단 남는 영역: 스마트폰 터치 조작부
             var controls = UiFactory.Rect("TouchControls", boxRt);
             controls.anchorMin = new Vector2(0f, 0f);
-            controls.anchorMax = new Vector2(1f, 0.42f);
-            controls.offsetMin = new Vector2(28f, 32f);
+            controls.anchorMax = new Vector2(1f, landscape ? .13f : .42f);
+            controls.offsetMin = new Vector2(28f, landscape ? 12f : 32f);
             controls.offsetMax = new Vector2(-28f, -12f);
 
             BuildControls(controls);
@@ -160,6 +174,26 @@ namespace TteokBangatgan.Phone.Games
 
         void BuildControls(RectTransform controls)
         {
+            if (_game.ControlProfile == GameControlProfile.Ski)
+            {
+                var hint = UiFactory.Label(controls, "ControlHint",
+                    "방향키 이동\nSPACE 재시작 · ENTER 새 코스",
+                    20, Color.white, TextAnchor.MiddleLeft);
+                hint.rectTransform.anchorMin = Vector2.zero;
+                hint.rectTransform.anchorMax = new Vector2(.21f, 1);
+                hint.rectTransform.offsetMin = new Vector2(12, 0);
+                hint.rectTransform.offsetMax = Vector2.zero;
+                DirectionButton(controls, "Left", "◀", .27f, .50f, -1, 0);
+                DirectionButton(controls, "Up", "▲", .43f, .50f, 0, -1);
+                DirectionButton(controls, "Down", "▼", .59f, .50f, 0, 1);
+                DirectionButton(controls, "Right", "▶", .75f, .50f, 1, 0);
+                var fresh = UiFactory.Button(controls, "NewCourse", "새 코스", 24,
+                    PhoneTheme.Accent, Color.white, _input.TriggerNew, 14);
+                var rect = (RectTransform)fresh.transform;
+                rect.anchorMin = new Vector2(.87f, .15f);
+                rect.anchorMax = new Vector2(1f, .85f);
+                rect.offsetMin = rect.offsetMax = Vector2.zero;
+            }
             if (_game.ControlProfile == GameControlProfile.SingleAction)
             {
                 var info = UiFactory.Label(controls, "ControlHint",
@@ -194,6 +228,16 @@ namespace TteokBangatgan.Phone.Games
             }
         }
 
+        void DirectionButton(RectTransform parent, string name, string text, float x, float y, int dx, int dy)
+        {
+            var button = UiFactory.Button(parent, name, text, 32, PhoneTheme.Accent, Color.white, null, 14);
+            var rect = (RectTransform)button.transform;
+            rect.anchorMin = rect.anchorMax = new Vector2(x, y);
+            rect.sizeDelta = new Vector2(120, 104);
+            var hold = button.gameObject.AddComponent<TouchHoldButton>();
+            hold.OnStateChanged = pressed => _input.SetTouchDirection(dx, dy, pressed);
+        }
+
         void Update()
         {
             if (_closed || _game == null) return;
@@ -209,15 +253,30 @@ namespace TteokBangatgan.Phone.Games
             }
 
             _game.Render();
+            SizeNativeScreen();
             _game.Canvas.FlushToTexture(_frameTexture);
         }
+
+        void OnApplicationFocus(bool focus) { if (!focus) _input?.ResetAll(); }
 
         /// <summary>진단/오프스크린 테스트용 수동 스텝 및 렌더.</summary>
         public void ForceRenderNow()
         {
             if (_game == null || _frameTexture == null) return;
             _game.Render();
+            Canvas.ForceUpdateCanvases();
+            SizeNativeScreen();
             _game.Canvas.FlushToTexture(_frameTexture);
+        }
+
+        void SizeNativeScreen()
+        {
+            if (_pixelArea == null || _canvas == null) return;
+            float scale = _canvas.scaleFactor;
+            var available = _pixelArea.rect.size * scale;
+            float fit = Mathf.Min(available.x / _game.NativeWidth, available.y / _game.NativeHeight);
+            float integer = fit >= 1 ? Mathf.Floor(fit) : 1f / Mathf.Ceil(1f / Mathf.Max(.01f, fit));
+            _screenImage.rectTransform.sizeDelta = new Vector2(_game.NativeWidth, _game.NativeHeight) * integer / scale;
         }
 
         public void Close()

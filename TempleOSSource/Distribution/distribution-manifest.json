@@ -1,0 +1,41 @@
+{
+  "source": "https://templeos.org/Downloads/TempleOS.ISO",
+  "md5": "2facf5d7cfa08de4c47aede4a64cfb44",
+  "games": [
+    {
+      "name": "BlackDiamond",
+      "cluster": 26949,
+      "compressedBytes": 10215,
+      "bytes": 62047,
+      "sha256": "78534f1bf2d7e174986405db301c74b11c44c54b15d0bf0299d9631e7127e37e"
+    },
+    {
+      "name": "FlapBat",
+      "cluster": 27045,
+      "compressedBytes": 4224,
+      "bytes": 7660,
+      "sha256": "b0000d22e8870f7be275f60e9ce98de724582aad3cc0ab5b9dba786ea84e8ad4"
+    },
+    {
+      "name": "BomberGolf",
+      "cluster": 26969,
+      "compressedBytes": 6939,
+      "bytes": 18917,
+      "sha256": "9a4712a266cd19798a32dbc8406a1b2bb9524d1117abd7b546fffda5fd55023c"
+    },
+    {
+      "name": "Varoom",
+      "cluster": 27263,
+      "compressedBytes": 10674,
+      "bytes": 22316,
+      "sha256": "e8671b31da6e3ba249780aa277487611296917231ba4b4efb7111549bab4b089"
+    },
+    {
+      "name": "CastleFrankenstein",
+      "cluster": 26983,
+      "compressedBytes": 9405,
+      "bytes": 21125,
+      "sha256": "2eb19bbf98230d18dfafd109e96c350be602a909de25df05ef50d4a5b22d8dc2"
+    }
+  ]
+}

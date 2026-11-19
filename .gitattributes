@@ -1,0 +1,3 @@
+TempleOSSource/**/*.HC -text -diff
+TempleOSSource/*.HC -text -diff
+*.bytes binary
