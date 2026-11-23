@@ -46,12 +46,14 @@ namespace TteokBangatgan.Phone
             var apps = UiFactory.Rect("Apps", container);
             apps.anchorMin = apps.anchorMax = new Vector2(.5f, .27f);
             apps.sizeDelta = new Vector2(620, 190);
-            BuildIcon(apps, "히로인", Glyph.Profile, PhoneTheme.LineGreen, -1, 0,
+            BuildIcon(apps, "히로인", Glyph.Profile, PhoneTheme.LineGreen, -1.5f, 0,
                 () => shell.OpenPhoneApp(new HeroineApp()), true);
-            BuildIcon(apps, "게임", Glyph.Game, PhoneTheme.MutedRed, 0, 0,
+            BuildIcon(apps, "게임", Glyph.Game, PhoneTheme.MutedRed, -.5f, 0,
                 () => shell.OpenPhoneApp(new Games.GamesApp()), true);
-            BuildIcon(apps, "사진", Glyph.Photo, PhoneTheme.AccentWarm, 1, 0,
+            BuildIcon(apps, "사진", Glyph.Photo, PhoneTheme.AccentWarm, .5f, 0,
                 () => shell.OpenPhoneApp(new PhotosApp()), true);
+            BuildIcon(apps, "엔딩", Glyph.Ending, PhoneTheme.Hex("#452B1B"), 1.5f, 0,
+                () => shell.OpenPhoneApp(new EndingsApp()), true);
 
             var dock = UiFactory.GlassPanel(container, "Dock", PhoneTheme.ScreenAlt, true, Mathf.RoundToInt(UiCorners.HomeDockRadius));
             var dockRt = dock.rectTransform;
@@ -68,8 +70,8 @@ namespace TteokBangatgan.Phone
                 () => shell.OpenPhoneApp(new SettingsApp()));
         }
 
-        enum Glyph { Message, Heart, Settings, Profile, Game, Photo }
-        static readonly Sprite[] icons = new Sprite[6];
+        enum Glyph { Message, Heart, Settings, Profile, Game, Photo, Ending }
+        static readonly Sprite[] icons = new Sprite[7];
 
         static Sprite IconSprite(Glyph glyph, Color color)
         {
@@ -122,6 +124,12 @@ namespace TteokBangatgan.Phone
                     float frame = Mathf.Min(.50f - Mathf.Abs(x), .36f - Mathf.Abs(y));
                     float lens = .16f - new Vector2(x, y).magnitude;
                     return Mathf.Clamp01(74f * Mathf.Min(frame, -lens) + .5f);
+                case Glyph.Ending:
+                    // 다섯 꼭지 별
+                    float starRadius = new Vector2(x, y).magnitude;
+                    float starAngle = Mathf.Atan2(x, y) * 5f;
+                    float starEdge = .22f + .24f * Mathf.Pow(Mathf.Clamp01(Mathf.Cos(starAngle) * .5f + .5f), 3f);
+                    return Mathf.Clamp01((starEdge - starRadius) * 74f + .5f);
                 default:
                     float radius = new Vector2(x, y).magnitude;
                     float angle = Mathf.Atan2(y, x) * 8f;
@@ -137,7 +145,7 @@ namespace TteokBangatgan.Phone
                 PhoneTheme.TextPrimary, () => onClick(), Mathf.RoundToInt(UiCorners.HomeIconSize * .25f));
             var iRt = (RectTransform)button.transform;
             iRt.sizeDelta = new Vector2(UiCorners.HomeIconSize, UiCorners.HomeIconSize);
-            float gap = showLabel ? 228f : (UiCorners.HomeDockWidth - 2 * 19f * UiCorners.HomeScale - UiCorners.HomeIconSize) / 2f;
+            float gap = showLabel ? 190f :(UiCorners.HomeDockWidth - 2 * 19f * UiCorners.HomeScale - UiCorners.HomeIconSize) / 2f;
             iRt.anchoredPosition = new Vector2(xNorm * gap, 0);
             var colors = button.colors;
             colors.normalColor = Color.white;

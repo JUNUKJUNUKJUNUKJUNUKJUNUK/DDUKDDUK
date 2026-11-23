@@ -19,6 +19,23 @@ namespace TteokBangatgan.Phone
 
         public StoryApp(string activityId) { this.activityId = activityId; }
 
+        public string ActivityId => activityId;
+
+        public static string EndingTitle(string result) => result switch
+        {
+            "seoul" => "서울행",
+            "together" => "함께하는 내일",
+            "promise" => "별 아래의 약속",
+            _ => "데이트 종료"
+        };
+
+        /// <summary>현재 진행 위치의 장소 이름(저장 창 요약·썸네일용).</summary>
+        public static string LocationOf(StoryData story, StoryProgress progress) => FindLocation(story, progress);
+
+        /// <summary>
+        /// 셸이 이 앱을 그릴 위치를 정한다.
+        /// 문자 대화 구간이면 휴대폰 화면(대화창)을, 그 밖에는 장면을 그린다.
+        /// </summary>
         public void Build(RectTransform container, PhoneShell shell)
         {
             var story = shell.Stories.Find(activityId);
@@ -33,6 +50,17 @@ namespace TteokBangatgan.Phone
                     return;
                 }
             }
+            BuildScene(container, shell, interactive: true);
+        }
+
+        /// <summary>
+        /// 데이트 장면(배경·인물·대사창)을 그린다.
+        /// interactive=false는 폰이 장면 위로 올라와 있을 때 뒤에 깔리는 장면으로, 조작 버튼을 만들지 않는다.
+        /// </summary>
+        public void BuildScene(RectTransform container, PhoneShell shell, bool interactive)
+        {
+            var story = shell.Stories.Find(activityId);
+            var progress = shell.State.Stories.Find(s => s.activityId == activityId);
             var frame = Panel(container, "StoryFrame", Night, 0, 0, 1, 1);
             GlassBackdropSource.Mark(frame);
             if (story == null || progress == null)
@@ -51,39 +79,43 @@ namespace TteokBangatgan.Phone
             var artwork = SceneArtwork.KeyFor(location);
             if (Application.isPlaying && artwork != null && shell.State.RememberScene(location))
                 shell.SaveProgress();
-            BuildStage(frame, story, location, artwork, speaks);
+            BuildStage(frame, story, location, artwork, speaks, node?.expression);
+
+            // 폰이 위에 올라와 있는 동안: 배경과 인물만 남긴다. 대사창·조작 버튼은 폰에 가려지므로 만들지 않는다.
+            if (!interactive) return;
 
             bool choosing = node?.type == "choice";
             var lineBox = Panel(frame, "Dialogue", Pale, .13f, .084f, .87f, choosing ? .302f : .252f, UiCorners.Dialogue);
             var footer = UiFactory.Rect("Controls", frame);
             Place(footer, .13f, .021f, .87f, .068f);
             Panel(footer, "ToolbarRule", new Color(Pale.r, Pale.g, Pale.b, .19f), 0, .97f, 1, 1);
-            Button(footer, "Sound", shell.State.Sound ? "소리 끄기" : "소리 켜기", 0, .02f, .12f, .94f, () =>
+            Button(footer, "Sound", shell.State.Sound ? "소리 끄기" : "소리 켜기", 0, .02f, .105f, .94f, () =>
             {
                 shell.State.Sound = !shell.State.Sound;
                 if (!shell.State.Sound) shell.StorySound.StopEffects();
                 shell.SaveProgress();
                 shell.RenderStack();
             });
-            var status = Label(footer, "Status", "자동 저장", 19, PhoneTheme.Gold, TextAnchor.MiddleCenter, .39f, .08f, .61f, .9f);
-            Button(footer, "Save", "저장", .126f, .02f, .208f, .94f, () =>
-            {
-                shell.SaveProgress();
-                shell.StorySound.PlayEffect("Save", shell.State.Sound);
-                status.text = "저장했어요";
-            });
+            Button(footer, "Save", "저장", .107f, .02f, .167f, .94f, () => shell.OpenSaveLoad(SaveLoadMode.Save));
+            Button(footer, "Load", "불러오기", .172f, .02f, .25f, .94f, () => shell.OpenSaveLoad(SaveLoadMode.Load));
+            Button(footer, "Phone", "휴대폰  ↑", .255f, .02f, .335f, .94f, shell.RaisePhone);
+            Label(footer, "Status", "자동 저장", 19, PhoneTheme.Gold, TextAnchor.MiddleCenter, .34f, .08f, .47f, .9f);
+            StoryPlayback playback = null;
+            Button(footer, "Log", "대사 로그", .48f, .02f, .565f, .94f, () => { backlog = true; shell.RenderStack(); });
+            var autoText = Button(footer, "Auto", shell.AutoPlay ? "자동: 켬" : "자동: 끔", .57f, .02f, .665f, .94f,
+                () => playback?.ToggleAuto()).GetComponentInChildren<Text>();
+            var skipText = Button(footer, "Skip", shell.SkipRead ? "스킵: 켬" : "스킵: 끔", .67f, .02f, .765f, .94f,
+                () => playback?.ToggleSkip()).GetComponentInChildren<Text>();
             Button(footer, "Exit", "목록으로  ›", .855f, .02f, 1, .94f, shell.Back);
 
             if (progress.completed)
             {
-                var endingTitle = progress.result switch
-                {
-                    "seoul" => "서울행",
-                    "together" => "함께하는 내일",
-                    "promise" => "별 아래의 약속",
-                    _ => "데이트 종료"
-                };
-                Speaker(lineBox, endingTitle);
+                shell.StorySound.StopVoice();
+                shell.AutoPlay = shell.SkipRead = false;
+                autoText.text = "자동: 끔";
+                skipText.text = "스킵: 끔";
+                if (backlog) BuildBacklog(frame, shell, story, progress);
+                Speaker(lineBox, EndingTitle(progress.result));
                 Label(lineBox, "Completion", story.ending ? "임소은 루트를 끝까지 읽었어요." : "오늘 함께한 이야기가 끝났어요.",
                     34, Ink, TextAnchor.MiddleLeft, .035f, .10f, .66f, .66f);
                 Button(lineBox, "Replay", "처음부터 읽기", .68f, .23f, .96f, .72f, () =>
@@ -97,16 +129,22 @@ namespace TteokBangatgan.Phone
                 return;
             }
 
-            var speaker = string.IsNullOrEmpty(node.speaker)
-                ? node.type == "choice" ? "선택" : node.type == "stage" ? "장면" : "이야기"
-                : node.speaker.Replace("소은 메시지", "소은 · 문자").Replace("주인공 메시지", "주인공 · 문자");
-            Speaker(lineBox, speaker);
+            Speaker(lineBox, SpeakerName(node));
             var label = Label(lineBox, "Line", node.text, 34, Ink, TextAnchor.MiddleLeft,
                 .035f, choosing ? .45f : .10f, choosing ? .965f : .83f, .68f);
             label.resizeTextForBestFit = true;
             label.resizeTextMinSize = 23;
             label.resizeTextMaxSize = 34;
             label.verticalOverflow = VerticalWrapMode.Truncate;
+
+            // 이 대사를 전에 읽었는지(스킵 가능 여부)는 표시하기 직전 상태로 판단한다.
+            var lineKey = PhoneState.LineKey(activityId, progress.cursor);
+            bool wasRead = shell.State.IsLineRead(lineKey);
+            shell.State.MarkLineRead(lineKey);
+            // 대사 음성: 클립이 있으면 재생, 없으면 조용히 넘어간다. 스킵 중에는 틀지 않는다.
+            shell.StorySound.PlayVoice(story.VoiceKey(progress.cursor), shell.State.Sound && !shell.SkipRead);
+            playback = StoryPlayback.Attach(frame.gameObject, shell, label, node.text, !choosing && !backlog, wasRead,
+                () => Advance(shell, story, progress, null, quiet: shell.SkipRead), autoText, skipText);
 
             if (choosing)
             {
@@ -133,8 +171,44 @@ namespace TteokBangatgan.Phone
             }
             else
             {
-                Button(lineBox, "Advance", "다음  ›", .85f, .14f, .966f, .52f, () => Advance(shell, story, progress));
+                Button(lineBox, "Advance", "다음  ›", .85f, .14f, .966f, .52f, () => playback.Click());
             }
+
+            if (backlog) BuildBacklog(frame, shell, story, progress);
+        }
+
+        /// <summary>대사 로그 창이 열려 있는지. 장면을 다시 그려도 유지된다.</summary>
+        bool backlog;
+
+        /// <summary>지금까지 지나온 대사(현재 대사 포함)를 모아 보여주는 창. 연출 지시·선택지 목록은 빼고 대사만 담는다.</summary>
+        void BuildBacklog(RectTransform frame, PhoneShell shell, StoryData story, StoryProgress progress)
+        {
+            var shade = Panel(frame, "BacklogShade", new Color(Night.r, Night.g, Night.b, .72f), 0, 0, 1, 1);
+            shade.GetComponent<Image>().raycastTarget = true;
+            var box = Panel(shade, "Backlog", Pale, .16f, .07f, .84f, .93f, UiCorners.Dialogue);
+            box.GetComponent<Image>().raycastTarget = true;
+            var title = Label(box, "Title", "대사 로그", 34, Ink, TextAnchor.MiddleLeft, .045f, .895f, .6f, .975f);
+            title.fontStyle = FontStyle.Bold;
+            Button(box, "CloseLog", "닫기  ×", .8f, .905f, .965f, .97f, () => { backlog = false; shell.RenderStack(); });
+
+            var scroll = UiFactory.Scroll(box, "LogScroll", out var content, 8, new RectOffset(40, 40, 8, 28));
+            Place((RectTransform)scroll.transform, 0, 0, 1, .88f);
+            int last = progress.completed ? story.nodes.Count - 1 : progress.cursor;
+            for (int i = 0; i <= last && i < story.nodes.Count; i++)
+            {
+                var entry = story.nodes[i];
+                if (!MatchesBranch(entry, progress) || IsProductionCue(entry) || entry.type == "choice") continue;
+                if (string.IsNullOrEmpty(entry.text)) continue;
+                var who = UiFactory.Label(content, "Speaker", SpeakerName(entry), 22, Accent, TextAnchor.LowerLeft, FontStyle.Bold);
+                who.supportRichText = false;
+                var text = UiFactory.Label(content, "Text", entry.text, 28, Ink, TextAnchor.UpperLeft);
+                text.supportRichText = false;
+                var gap = UiFactory.Rect("Gap", content);
+                UiFactory.Size(gap, 10);
+            }
+            Canvas.ForceUpdateCanvases();
+            LayoutRebuilder.ForceRebuildLayoutImmediate(content);
+            scroll.verticalNormalizedPosition = 0;
         }
 
         public bool UsesPhone(PhoneShell shell)
@@ -228,12 +302,13 @@ namespace TteokBangatgan.Phone
             scroll.verticalNormalizedPosition = 0;
         }
 
-        static void Advance(PhoneShell shell, StoryData story, StoryProgress progress, StoryOption option = null)
+        static void Advance(PhoneShell shell, StoryData story, StoryProgress progress, StoryOption option = null, bool quiet = false)
         {
             progress.Advance(story, option);
             while (!progress.completed && IsProductionCue(story.nodes[progress.cursor]))
                 progress.Advance(story);
-            if (option != null) shell.PlaySound("Choice");
+            if (quiet) { }   // 스킵 중에는 넘길 때마다 효과음을 내지 않는다.
+            else if (option != null) shell.PlaySound("Choice");
             else if (!progress.completed && StoryMessage(story.nodes[progress.cursor].speaker, out var incoming))
             {
                 if (incoming && shell.State.Notifications) shell.PlaySound("Ping", notification: true);
@@ -263,7 +338,9 @@ namespace TteokBangatgan.Phone
             return speaker?.Contains("문자") == true || speaker?.Contains("메시지") == true;
         }
 
-        static void BuildStage(RectTransform frame, StoryData story, string location, string artwork, bool speaks)
+        /// <param name="expression">현재 대사의 표정 ID(StoryNode.expression). 비었거나 그림이 없으면 기본 초상화.</param>
+        static void BuildStage(RectTransform frame, StoryData story, string location, string artwork, bool speaks,
+            string expression = null)
         {
             var interior = location.Contains("화방") || location.Contains("서점") || location.Contains("떡") || location.Contains("호프");
             var stars = location.Contains("천문대") || location.Contains("잔디밭") || location.Contains("언덕");
@@ -287,7 +364,7 @@ namespace TteokBangatgan.Phone
                 }
             }
 
-            var art = Resources.Load<Texture2D>("Story/Art/Soeun");
+            var art = SoeunExpression.LoadPortrait(expression);
             if (art != null)
             {
                 var column = UiFactory.Rect("PortraitColumn", stage);
@@ -338,6 +415,10 @@ namespace TteokBangatgan.Phone
             return "임소은과의 데이트";
         }
 
+        static string SpeakerName(StoryNode node) => string.IsNullOrEmpty(node.speaker)
+            ? node.type == "choice" ? "선택" : node.type == "stage" ? "장면" : "이야기"
+            : node.speaker.Replace("소은 메시지", "소은 · 문자").Replace("주인공 메시지", "주인공 · 문자");
+
         static void Speaker(RectTransform frame, string speaker)
         {
             var name = Label(frame, "Speaker", speaker, 25, Accent, TextAnchor.MiddleLeft, .035f, .70f, .90f, .93f);
@@ -372,7 +453,8 @@ namespace TteokBangatgan.Phone
         static Button Button(Transform parent, string name, string text, float left, float bottom,
             float right, float top, UnityAction callback)
         {
-            bool secondary = name == "Sound" || name == "Save" || name == "Exit";
+            bool secondary = name == "Sound" || name == "Save" || name == "Load" || name == "Phone" || name == "Exit" ||
+                name == "Log" || name == "Auto" || name == "Skip";
             var button = UiFactory.Button(parent, name, text, secondary ? 20 : 25,
                 secondary ? new Color(1, 1, 1, .12f) : Accent, Pale, callback, UiCorners.Control);
             if (secondary)

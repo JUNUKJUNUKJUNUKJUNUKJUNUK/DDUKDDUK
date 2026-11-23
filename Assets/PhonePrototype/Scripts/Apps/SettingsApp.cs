@@ -40,6 +40,16 @@ namespace TteokBangatgan.Phone
                 shell.RenderStack();
             });
 
+            var speed = UiFactory.Button(content, "TextSpeed", "글자 속도:  " + shell.State.TextSpeedName, 26,
+                PhoneTheme.ScreenAlt, PhoneTheme.TextPrimary, null, 20);
+            UiFactory.Size((RectTransform)speed.transform, 84f);
+            speed.onClick.AddListener(() =>
+            {
+                shell.State.TextSpeed = (shell.State.TextSpeed + 1) % PhoneState.TextSpeedNames.Length;
+                shell.SaveOptions();
+                shell.RenderStack();
+            });
+
             var gap = UiFactory.Rect("Gap", content);
             UiFactory.Size(gap, 18f);
 
@@ -60,6 +70,17 @@ namespace TteokBangatgan.Phone
             var reset = UiFactory.Button(content, "Reset", "보유금 초기화", 28, PhoneTheme.Hex("#FFF5E3"), PhoneTheme.AccentWarm,
                 () => { shell.State.Money = shell.Database.startMoney; shell.SaveProgress(); shell.Toast("보유금을 초기화했어요"); shell.RenderStack(); }, 26);
             UiFactory.Size((RectTransform)reset.transform, 96f);
+
+            var saveRow = UiFactory.Rect("SaveLoad", content);
+            UiFactory.Size(saveRow, 84f);
+            var layout = saveRow.gameObject.AddComponent<HorizontalLayoutGroup>();
+            layout.spacing = 14;
+            layout.childControlWidth = layout.childControlHeight = true;
+            layout.childForceExpandWidth = layout.childForceExpandHeight = true;
+            UiFactory.Button(saveRow, "Save", "저장하기", 26, PhoneTheme.Accent, PhoneTheme.ScreenAlt,
+                () => shell.OpenSaveLoad(SaveLoadMode.Save), 20);
+            UiFactory.Button(saveRow, "Load", "불러오기", 26, PhoneTheme.ScreenAlt, PhoneTheme.TextPrimary,
+                () => shell.OpenSaveLoad(SaveLoadMode.Load), 20);
 
             var title = UiFactory.Button(content, "Title", "타이틀 화면", 26, PhoneTheme.ScreenAlt,
                 PhoneTheme.TextPrimary, () => shell.OpenPhoneApp(new TitleApp()), 20);

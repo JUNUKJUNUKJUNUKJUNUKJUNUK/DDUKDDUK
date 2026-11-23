@@ -39,6 +39,15 @@
       "color": "#8A7BC8",
       "initial": "소",
       "affinity": 55,
+      "profile": [
+        { "label": "나이", "value": "24세" },
+        { "label": "생일", "value": "" },
+        { "label": "키", "value": "161cm" },
+        { "label": "직업", "value": "만화가·일러스트레이터·버튜버" },
+        { "label": "관계", "value": "2살 연하 옆집 동생" },
+        { "label": "좋아하는 것", "value": "" },
+        { "label": "잘하는 것", "value": "" }
+      ],
       "weekendActivities": [
         { "id": "w_artshop", "name": "화방 + 독립서점", "cost": 40000 },
         { "id": "w_aquarium", "name": "수족관", "cost": 90000 },

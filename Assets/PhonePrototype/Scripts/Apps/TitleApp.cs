@@ -36,15 +36,16 @@ namespace TteokBangatgan.Phone
                 fitter.aspectRatio = (float)titleTexture.width / titleTexture.height;
             }
 
-            Menu(container, "NewGame", "새로 하기", .66f, Green, Paper, () =>
+            Menu(container, "NewGame", "새로 하기", .70f, Green, Paper, () =>
             {
                 if (state.HasSave) { confirmNew = true; shell.RenderStack(); }
                 else shell.StartNewGame();
             });
-            var resume = Menu(container, "Continue", "이어 하기", .55f, state.HasSave ? Paper : Muted, Ink, shell.PushHome);
+            var resume = Menu(container, "Continue", "이어 하기", .59f, state.HasSave ? Paper : Muted, Ink, shell.ContinueGame);
             resume.interactable = state.HasSave;
-            Menu(container, "Settings", "환경 설정", .44f, Paper, Ink, () => { settings = true; shell.RenderStack(); });
-            Menu(container, "Exit", "종료", .33f, Paper, Ink, Application.Quit);
+            Menu(container, "Load", "불러오기", .48f, Paper, Ink, () => shell.OpenSaveLoad(SaveLoadMode.Load));
+            Menu(container, "Settings", "환경 설정", .37f, Paper, Ink, () => { settings = true; shell.RenderStack(); });
+            Menu(container, "Exit", "종료", .26f, Paper, Ink, Application.Quit);
 
             if (settings) BuildSettings(container, shell);
             if (confirmNew)
@@ -85,11 +86,23 @@ namespace TteokBangatgan.Phone
                 modeText.text = fullScreen ? "■  전체 화면" : "□  창 모드";
             });
 
+            var speedLabel = UiFactory.Label(dialog, "TextSpeedLabel", "글자 속도", 27, Ink);
+            Place(speedLabel.rectTransform, .10f, .175f, .40f, .265f);
+            var speed = UiFactory.Button(dialog, "TextSpeed", state.TextSpeedName, 25, Paper, Ink, null, 3);
+            Place((RectTransform)speed.transform, .44f, .175f, .89f, .265f);
+            var speedText = speed.GetComponentInChildren<Text>();
+            speed.onClick.AddListener(() =>
+            {
+                state.TextSpeed = (state.TextSpeed + 1) % PhoneState.TextSpeedNames.Length;
+                speedText.text = state.TextSpeedName;
+            });
+
             ActionButton(dialog, "Defaults", "기본값 복원", .10f, .47f, false, () =>
             {
                 state.MasterVolume = 1;
                 state.MusicVolume = .36f;
                 state.EffectsVolume = .58f;
+                state.TextSpeed = 1;
                 shell.StorySound.SetLevels(state);
                 shell.RenderStack();
             });

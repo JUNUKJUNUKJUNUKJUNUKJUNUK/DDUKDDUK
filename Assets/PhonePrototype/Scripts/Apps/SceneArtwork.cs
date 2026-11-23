@@ -5,6 +5,15 @@ namespace TteokBangatgan.Phone
 {
     public static class SceneArtwork
     {
+        /// <summary>사진 앱 앨범에 표시하는 모든 장소(그림 하나당 대표 이름 하나).</summary>
+        public static readonly (string key, string name)[] AllPlaces =
+        {
+            ("RiceCakeShop", "떡집"), ("Street1", "방앗간 앞"), ("Street0", "걷는 골목"), ("Park", "공원"),
+            ("CinemaLobby", "영화관 로비"), ("Street2", "상영관"), ("Street3", "호프집"), ("Culture0", "노래방"),
+            ("Culture1", "화방 앞"), ("Culture2", "화방"), ("Culture3", "독립서점"), ("Campus0", "대학교"),
+            ("Campus1", "대학교 잔디밭"), ("Campus2", "동네 언덕"), ("Campus3", "동네 언덕 · 그다음 날"), ("Observatory", "천문대")
+        };
+
         public static string KeyFor(string location)
         {
             return location switch

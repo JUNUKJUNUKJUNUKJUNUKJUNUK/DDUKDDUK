@@ -7,6 +7,14 @@ namespace TteokBangatgan.Phone
 {
     /// <summary>
     /// 게임 내 스마트폰 UI의 셸. 캔버스·폰 프레임·상태바·앱 전환을 담당한다.
+    ///
+    /// 화면은 두 층으로 나뉜다.
+    ///  - 스토리 캔버스(16:9): 타이틀과 데이트 장면.
+    ///  - 휴대폰 캔버스: 그 위에 놓이는 폰. 세 가지 상태를 가진다.
+    ///      Hidden  : 폰 없음. 장면만 보인다.
+    ///      Overlay : 장면 위로 폰을 들어 올린 상태. 대화(문자)가 필요하거나 플레이어가 직접 폰을 꺼냈을 때.
+    ///      Full    : 진행 중인 장면이 없을 때(홈·데이트 약속 잡기 등) 폰만 보이는 상태.
+    /// Hidden ↔ Overlay 전환은 폰을 아래에서 올리고 내리는 애니메이션으로 처리한다.
     /// </summary>
     public class PhoneShell : MonoBehaviour
     {
@@ -19,6 +27,14 @@ namespace TteokBangatgan.Phone
         const float StatusBarH = 92f;
         const float BottomBarH = 104f;
 
+        const float TransitionDuration = .18f;
+        const float RaiseDuration = .46f;
+        const float LowerDuration = .32f;
+        const float DimDuration = .30f;
+        const float OverlayDim = .62f;
+
+        enum PhoneMode { Hidden, Overlay, Full }
+
         public PhoneDatabase Database { get; private set; }
         public StoryLibrary Stories { get; private set; }
         public PhoneState State { get; private set; }
@@ -29,10 +45,12 @@ namespace TteokBangatgan.Phone
         Canvas _storyCanvas;
         CanvasGroup _phoneTransition;
         CanvasGroup _storyTransition;
-        CanvasGroup _activeTransition;
-        float _transitionTime;
+        RectTransform _phoneRoot;
+        RectTransform _phoneBody;
+        Image _phoneBackdrop;
+        GameObject _lowerButton;
         SuikaGame _miniGame;
-        const float TransitionDuration = .18f;
+        SaveLoadWindow _saveWindow;
         public StoryAudio StorySound { get; private set; }
         public LiquidGlassBackdrop GlassBackdrop { get; private set; }
         Text _clock;
@@ -42,10 +60,29 @@ namespace TteokBangatgan.Phone
         float _toastTimer;
         float _clockTimer;
 
+        // 폰 애니메이션 상태 (0..1)
+        PhoneMode _mode = PhoneMode.Hidden;
+        float _slide, _slideTarget;   // 0 = 화면 아래, 1 = 제자리
+        float _dim, _dimTarget;       // 배경 어둡기(= Backdrop 알파)
+        float _fade = 1, _fadeTarget = 1; // 폰 캔버스 전체 알파 (Full 전환용 크로스페이드)
+        float _storyFade = 1;
+        bool _raising;
+        bool _lowerWanted;
+
         readonly List<IPhoneApp> _stack = new List<IPhoneApp>();
         HomeApp _home;
         Button _homeButton;
         AffinityIsland _phoneIsland;
+
+        /// <summary>장면 대사 자동 진행. 선택지·문자 대화·로그 창에서는 멈춘다.</summary>
+        public bool AutoPlay { get; set; }
+        /// <summary>이미 읽은 대사 스킵. 처음 보는 대사나 선택지에서 저절로 꺼진다.</summary>
+        public bool SkipRead { get; set; }
+
+        /// <summary>폰이 장면 위에 올라와 있는지(애니메이션 포함).</summary>
+        public bool PhoneRaised => _mode == PhoneMode.Overlay;
+        public bool PhoneVisible => _phoneCanvas != null && _phoneCanvas.gameObject.activeSelf;
+        IPhoneApp TopApp => _stack.Count > 0 ? _stack[_stack.Count - 1] : _home;
 
         void Awake()
         {
@@ -72,12 +109,8 @@ namespace TteokBangatgan.Phone
 
         void Update()
         {
-            if (_activeTransition != null)
-            {
-                _transitionTime += Time.unscaledDeltaTime;
-                _activeTransition.alpha = Mathf.SmoothStep(0, 1, _transitionTime / TransitionDuration);
-                if (_transitionTime >= TransitionDuration) _activeTransition = null;
-            }
+            AnimatePhone(Time.unscaledDeltaTime);
+
             _clockTimer -= Time.unscaledDeltaTime;
             if (_clockTimer <= 0f && _clock != null)
             {
@@ -102,20 +135,26 @@ namespace TteokBangatgan.Phone
             canvasGo.transform.SetParent(transform, false);
             var canvas = _phoneCanvas = canvasGo.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-            canvas.sortingOrder = 100;
+            // 스토리 캔버스(100) 위에 폰이 겹쳐 올라온다.
+            canvas.sortingOrder = 110;
 
             var scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(RefW, RefH);
             scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
 
-            var root = (RectTransform)canvasGo.transform;
+            var root = _phoneRoot = (RectTransform)canvasGo.transform;
             _phoneTransition = canvasGo.AddComponent<CanvasGroup>();
 
-            // 어두운 배경
-            var backdrop = UiFactory.Panel(root, "Backdrop", PhoneTheme.Backdrop);
+            // 배경: Full에서는 불투명, Overlay에서는 장면을 어둡게 덮는 반투명 막. 누르면 폰을 내려놓는다.
+            var backdrop = _phoneBackdrop = UiFactory.Panel(root, "Backdrop", PhoneTheme.Backdrop);
             GlassBackdropSource.Mark(backdrop);
             UiFactory.Stretch((RectTransform)backdrop.transform);
+            backdrop.raycastTarget = true;
+            var backdropButton = backdrop.gameObject.AddComponent<Button>();
+            backdropButton.transition = Selectable.Transition.None;
+            backdropButton.targetGraphic = backdrop;
+            backdropButton.onClick.AddListener(() => { if (CanLowerPhone()) LowerPhone(); });
 
             // 폰 바디
             var body = UiFactory.Panel(root, "PhoneBody", PhoneTheme.PhoneBody, true, 64);
@@ -124,7 +163,7 @@ namespace TteokBangatgan.Phone
             var rim = UiFactory.Panel(body.transform, "Rim", PhoneTheme.PhoneEdge, true, 98);
             GlassBackdropSource.Mark(rim);
             UiFactory.Stretch(rim.rectTransform, 5, 5, 5, 5);
-            var bodyRt = (RectTransform)body.transform;
+            var bodyRt = _phoneBody = (RectTransform)body.transform;
             bodyRt.anchorMin = bodyRt.anchorMax = bodyRt.pivot = new Vector2(0.5f, 0.5f);
             bodyRt.sizeDelta = new Vector2(PhoneW, PhoneH);
             body.raycastTarget = true;
@@ -148,6 +187,19 @@ namespace TteokBangatgan.Phone
 
             BuildToast(screenRt);
             _phoneIsland = AffinityIsland.Create(screenRt, this);
+
+            // 폰 오른쪽 아래, 폰과 함께 움직이는 '내려놓기' 버튼 (플레이어가 직접 꺼낸 경우에만 표시)
+            var lower = UiFactory.Button(bodyRt, "LowerPhone", "↓  내려놓기", 30, PhoneTheme.ScreenAlt,
+                PhoneTheme.TextPrimary, LowerPhone, UiCorners.Control);
+            var lowerRt = (RectTransform)lower.transform;
+            lowerRt.anchorMin = lowerRt.anchorMax = new Vector2(1f, 0f);
+            lowerRt.pivot = new Vector2(0f, 0f);
+            lowerRt.sizeDelta = new Vector2(236f, 96f);
+            lowerRt.anchoredPosition = new Vector2(36f, 48f);
+            _lowerButton = lower.gameObject;
+            _lowerButton.SetActive(false);
+
+            canvasGo.SetActive(false);
         }
 
         void BuildStoryCanvas()
@@ -171,6 +223,7 @@ namespace TteokBangatgan.Phone
             var fitter = _storyContent.gameObject.AddComponent<AspectRatioFitter>();
             fitter.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
             fitter.aspectRatio = 16f / 9f;
+            go.SetActive(false);
         }
 
         void BuildStatusBar(RectTransform screenRt)
@@ -220,7 +273,7 @@ namespace TteokBangatgan.Phone
 
             // 하단 영역 전체를 홈으로 가는 히트 영역으로 사용
             var home = UiFactory.Button(barRt, "HomeHit", "홈", 25, Color.clear,
-                PhoneTheme.Accent, PushHome, UiCorners.Control);
+                PhoneTheme.Accent, HomePressed, UiCorners.Control);
             var homeRt = (RectTransform)home.transform;
             homeRt.sizeDelta = new Vector2(186, 60);
             homeRt.anchoredPosition = new Vector2(0, 16);
@@ -249,40 +302,142 @@ namespace TteokBangatgan.Phone
 
         // -------------------------------------------------------------- navigation
 
+        int StoryIndex()
+        {
+            for (int i = _stack.Count - 1; i >= 0; i--)
+                if (_stack[i] is StoryApp) return i;
+            return -1;
+        }
+
         public void RenderStack()
         {
             if (_phoneIsland != null) _phoneIsland.SetExpanded(false, true);
-            IPhoneApp app = _stack.Count > 0 ? _stack[_stack.Count - 1] : (IPhoneApp)_home;
-            bool isStory = app is TitleApp || app is StoryApp storyApp && !storyApp.UsesPhone(this);
-            if (Application.isPlaying && _storyCanvas.gameObject.activeSelf != isStory && app is StoryApp)
-            {
-                _activeTransition = isStory ? _storyTransition : _phoneTransition;
-                _transitionTime = 0f;
-                _activeTransition.alpha = 0f;
-            }
-            else
-            {
-                _activeTransition = null;
-                _phoneTransition.alpha = _storyTransition.alpha = 1f;
-            }
-            _phoneCanvas.gameObject.SetActive(!isStory);
-            _storyCanvas.gameObject.SetActive(isStory);
-            UiFactory.Clear(_storyContent);
-            if (isStory)
-            {
-                app.Build(_storyContent, this);
-                if (app is StoryApp) AffinityIsland.Create(_storyContent, this);
-                GlassBackdrop.Invalidate(_storyCanvas);
-                return;
-            }
+            var top = TopApp;
+            int storyIndex = StoryIndex();
+            var story = storyIndex >= 0 ? (StoryApp)_stack[storyIndex] : null;
 
-            if (!(app is StoryApp)) StorySound.SetMusic(null, false);
-            UiFactory.Clear(_content);
-            if (_homeButton != null) _homeButton.gameObject.SetActive(_stack.Count > 0);
-            app.Build(_content, this);
-            _clock.enabled = _statusMoney.enabled = !(app is HomeApp);
-            GlassBackdrop.Invalidate(_phoneCanvas);
-            RefreshStatus();
+            // 1) 이번 화면의 모드 결정
+            PhoneMode mode;
+            IPhoneApp phoneApp = null;
+            bool conversation = false;
+            if (top is TitleApp) mode = PhoneMode.Hidden;
+            else if (top is StoryApp topStory)
+            {
+                conversation = topStory.UsesPhone(this);
+                mode = conversation ? PhoneMode.Overlay : PhoneMode.Hidden;
+                if (conversation) phoneApp = topStory;
+            }
+            else if (story != null) { mode = PhoneMode.Overlay; phoneApp = top; }
+            else { mode = PhoneMode.Full; phoneApp = top; }
+
+            // 2) 장면(스토리 캔버스)
+            bool storyWasActive = _storyCanvas.gameObject.activeSelf;
+            if (mode != PhoneMode.Full)
+            {
+                _storyCanvas.gameObject.SetActive(true);
+                UiFactory.Clear(_storyContent);
+                if (top is TitleApp) top.Build(_storyContent, this);
+                else if (mode == PhoneMode.Hidden) story.Build(_storyContent, this);
+                else story.BuildScene(_storyContent, this, interactive: false);
+                if (!(top is TitleApp) && mode == PhoneMode.Hidden) AffinityIsland.Create(_storyContent, this);
+                if (!storyWasActive && _mode != PhoneMode.Full && Application.isPlaying)
+                    _storyFade = 0f;
+            }
+            if (story == null && !(top is TitleApp)) StorySound.SetMusic(null, false);
+            if (story == null || top is TitleApp) StorySound.StopVoice();
+
+            // 3) 휴대폰 화면 내용 (내려가는 중에는 기존 화면을 그대로 둔다)
+            bool phoneWasVisible = PhoneVisible;
+            if (phoneApp != null)
+            {
+                _phoneCanvas.gameObject.SetActive(true);
+                UiFactory.Clear(_content);
+                if (_homeButton != null)
+                    _homeButton.gameObject.SetActive(mode == PhoneMode.Full ? _stack.Count > 0 : !conversation);
+                phoneApp.Build(_content, this);
+                _clock.enabled = _statusMoney.enabled = !(phoneApp is HomeApp);
+                RefreshStatus();
+            }
+            _lowerWanted = mode == PhoneMode.Overlay && !conversation;
+
+            // 4) 전환 애니메이션 목표값
+            SetMode(mode, phoneWasVisible);
+            GlassBackdrop.Invalidate(mode == PhoneMode.Hidden ? _storyCanvas : _phoneCanvas);
+        }
+
+        void SetMode(PhoneMode mode, bool phoneWasVisible)
+        {
+            var previous = _mode;
+            _mode = mode;
+            switch (mode)
+            {
+                case PhoneMode.Overlay:
+                    // 완전히 숨어 있던 폰은 화면 아래에서 출발한다. 내려가던 중이면 그 자리에서 다시 올라온다.
+                    if (!phoneWasVisible) { _slide = 0f; _dim = 0f; }
+                    _fade = 1f;
+                    _raising = previous != PhoneMode.Overlay;
+                    _slideTarget = 1f; _dimTarget = OverlayDim; _fadeTarget = 1f;
+                    break;
+                case PhoneMode.Full:
+                    if (!phoneWasVisible) { _fade = Application.isPlaying ? 0f : 1f; _slide = 1f; _dim = 1f; }
+                    _raising = false;
+                    _slideTarget = 1f; _dimTarget = 1f; _fadeTarget = 1f;
+                    break;
+                default:
+                    // Overlay에서는 아래로 내려가고, Full에서는 페이드아웃한다.
+                    _raising = false;
+                    if (previous == PhoneMode.Overlay) { _slideTarget = 0f; _dimTarget = 0f; _fadeTarget = 1f; }
+                    else { _fadeTarget = 0f; _slideTarget = _slide; _dimTarget = _dim; }
+                    break;
+            }
+            if (!Application.isPlaying) { _slide = _slideTarget; _dim = _dimTarget; _fade = _fadeTarget; _storyFade = 1f; }
+            AnimatePhone(0f);
+        }
+
+        void AnimatePhone(float dt)
+        {
+            if (_phoneBody == null) return;
+            bool moving = !Mathf.Approximately(_slide, _slideTarget);
+            _slide = Mathf.MoveTowards(_slide, _slideTarget, dt / (_raising ? RaiseDuration : LowerDuration));
+            _dim = Mathf.MoveTowards(_dim, _dimTarget, dt / DimDuration);
+            _fade = Mathf.MoveTowards(_fade, _fadeTarget, dt / TransitionDuration);
+            _storyFade = Mathf.MoveTowards(_storyFade, 1f, dt / TransitionDuration);
+
+            float hidden = -(Mathf.Max(_phoneRoot.rect.height, RefH) * .5f + PhoneH * .5f + 60f);
+            float eased = _raising ? EaseOutBack(_slide) : EaseOutCubic(_slide);
+            _phoneBody.anchoredPosition = new Vector2(0f, Mathf.LerpUnclamped(hidden, 0f, eased));
+            var c = PhoneTheme.Backdrop;
+            _phoneBackdrop.color = new Color(c.r, c.g, c.b, _dim);
+            _phoneTransition.alpha = _fade;
+            _storyTransition.alpha = _storyFade;
+            if (moving && GlassBackdrop != null) GlassBackdrop.Invalidate();
+
+            // '내려놓기' 버튼은 폰 옆 여백에 놓이므로, 세로로 좁은 창처럼 자리가 없으면 숨긴다(바깥 누르기로 대신 내려놓는다).
+            bool fits = _phoneRoot.rect.width >= PhoneW + 2f * 300f;
+            if (_lowerButton.activeSelf != (_lowerWanted && fits)) _lowerButton.SetActive(_lowerWanted && fits);
+
+            // 다 내려갔거나 사라진 폰은 비활성화한다.
+            if (_mode == PhoneMode.Hidden && _phoneCanvas.gameObject.activeSelf && (_slide <= 0f || _fade <= 0f))
+            {
+                _phoneCanvas.gameObject.SetActive(false);
+                _lowerWanted = false;
+                _lowerButton.SetActive(false);
+            }
+            // 폰이 화면을 완전히 덮으면 뒤의 장면을 정리한다.
+            if (_mode == PhoneMode.Full && _storyCanvas.gameObject.activeSelf && _fade >= 1f && _dim >= 1f && _slide >= 1f)
+            {
+                _storyCanvas.gameObject.SetActive(false);
+                UiFactory.Clear(_storyContent);
+            }
+        }
+
+        static float EaseOutCubic(float t) { t = 1f - t; return 1f - t * t * t; }
+
+        static float EaseOutBack(float t)
+        {
+            const float c1 = 1.05f, c3 = c1 + 1f;
+            float u = t - 1f;
+            return 1f + c3 * u * u * u + c1 * u * u;
         }
 
         public void PlaySound(string cue, bool notification = false) =>
@@ -312,22 +467,76 @@ namespace TteokBangatgan.Phone
             RenderStack();
         }
 
+        /// <summary>장면을 보던 중 플레이어가 직접 폰을 꺼낸다.</summary>
+        public void RaisePhone()
+        {
+            if (!(TopApp is StoryApp story) || story.UsesPhone(this)) return;
+            PlaySound("Interface");
+            _stack.Add(new HomeApp());
+            RenderStack();
+        }
+
+        bool CanLowerPhone() => _mode == PhoneMode.Overlay && !(TopApp is StoryApp) && StoryIndex() >= 0;
+
+        /// <summary>직접 꺼낸 폰을 내려놓고 장면으로 돌아간다.</summary>
+        public void LowerPhone()
+        {
+            if (!CanLowerPhone()) return;
+            int storyIndex = StoryIndex();
+            _stack.RemoveRange(storyIndex + 1, _stack.Count - storyIndex - 1);
+            PlaySound("Interface");
+            RenderStack();
+        }
+
+        /// <summary>폰 하단 홈 버튼. 장면 위에 폰을 꺼낸 상태에서는 장면을 지우지 않고 폰 홈으로만 이동한다.</summary>
+        void HomePressed()
+        {
+            int storyIndex = StoryIndex();
+            if (storyIndex >= 0 && !(TopApp is StoryApp))
+            {
+                if (TopApp is HomeApp) { LowerPhone(); return; }
+                _stack.RemoveRange(storyIndex + 1, _stack.Count - storyIndex - 1);
+                _stack.Add(new HomeApp());
+                PlaySound("Interface");
+                RenderStack();
+                return;
+            }
+            PushHome();
+        }
+
         public void StartNewGame()
         {
             var options = State;
             Database = PhoneDatabaseLoader.Load();
-            State = new PhoneState(Database)
-            {
-                Sound = options.Sound,
-                Vibration = options.Vibration,
-                Notifications = options.Notifications,
-                AlternateTitleMusic = options.AlternateTitleMusic,
-                MasterVolume = options.MasterVolume,
-                MusicVolume = options.MusicVolume,
-                EffectsVolume = options.EffectsVolume
-            };
+            State = new PhoneState(Database);
+            CopyOptions(options, State);
+            _stack.Clear();
             SaveProgress();
-            PushHome();
+            RenderStack();
+        }
+
+        /// <summary>자동 저장 위치에서 이어 한다. 진행 중이던 장면이 있으면 그 장면으로 바로 돌아간다.</summary>
+        public void ContinueGame()
+        {
+            _stack.Clear();
+            var activity = State.ResumeActivity;
+            var progress = string.IsNullOrEmpty(activity) ? null : State.Stories.Find(s => s.activityId == activity);
+            if (progress != null && !progress.completed && Stories.Find(activity) != null)
+                _stack.Add(new StoryApp(activity));
+            RenderStack();
+        }
+
+        static void CopyOptions(PhoneState from, PhoneState to)
+        {
+            to.Sound = from.Sound;
+            to.Vibration = from.Vibration;
+            to.Notifications = from.Notifications;
+            to.AlternateTitleMusic = from.AlternateTitleMusic;
+            to.MasterVolume = from.MasterVolume;
+            to.MusicVolume = from.MusicVolume;
+            to.EffectsVolume = from.EffectsVolume;
+            to.TextSpeed = from.TextSpeed;
+            from.ShareReadLines(to);
         }
 
         public void RefreshStatus()
@@ -343,13 +552,78 @@ namespace TteokBangatgan.Phone
             if (_toastGroup != null) _toastGroup.alpha = 1f;
         }
 
-        /// <summary>이스터에그: 수박게임 오버레이를 띄운다.</summary>
-        public void SaveProgress() => State.Save(Database);
-        public void SaveOptions() => State.Save(Database, startGame: false);
+        // -------------------------------------------------------------- save / load
+
+        /// <summary>저장 직전에 현재 위치(진행 중인 장면, 장소, 요약)를 상태에 기록한다.</summary>
+        void CaptureResume()
+        {
+            if (TopApp is TitleApp) return;   // 타이틀에서는 마지막 진행 위치를 유지한다.
+            int storyIndex = StoryIndex();
+            if (storyIndex >= 0)
+            {
+                var app = (StoryApp)_stack[storyIndex];
+                var story = Stories.Find(app.ActivityId);
+                var progress = State.Stories.Find(s => s.activityId == app.ActivityId);
+                if (story != null && progress != null && !progress.completed)
+                {
+                    var location = StoryApp.LocationOf(story, progress);
+                    State.ResumeActivity = app.ActivityId;
+                    State.ResumeLocation = location;
+                    State.ResumeSummary = story.title + "  ·  " + location;
+                    return;
+                }
+            }
+            State.ResumeActivity = "";
+            State.ResumeLocation = "";
+            State.ResumeSummary = "휴대폰 · " + (TopApp?.Title ?? "홈");
+        }
+
+        public void SaveProgress()
+        {
+            CaptureResume();
+            State.Save(Database);
+        }
+
+        public void SaveOptions()
+        {
+            CaptureResume();
+            State.Save(Database, startGame: false);
+        }
+
+        public bool SaveToSlot(int slot)
+        {
+            CaptureResume();
+            return State.SaveSlot(Database, slot);
+        }
+
+        /// <summary>슬롯(0 = 자동 저장)을 불러와 저장 당시 장면으로 돌아간다. 환경 설정은 유지한다.</summary>
+        public bool LoadSlot(int slot)
+        {
+            var database = PhoneDatabaseLoader.Load();
+            var loaded = new PhoneState(database);
+            if (!loaded.LoadSlot(database, slot)) return false;
+            CopyOptions(State, loaded);
+            Database = database;
+            State = loaded;
+            StorySound.SetLevels(State);
+            ContinueGame();
+            SaveProgress();
+            Toast("기록을 불러왔어요");
+            return true;
+        }
+
+        /// <summary>저장/불러오기 창을 연다. 타이틀 화면에서는 불러오기만 가능하다.</summary>
+        public void OpenSaveLoad(SaveLoadMode mode)
+        {
+            if (_saveWindow != null) return;
+            PlaySound("Interface");
+            _saveWindow = SaveLoadWindow.Open(this, mode, allowSave: !(TopApp is TitleApp));
+        }
 
         void OnApplicationPause(bool paused) { if (paused && State?.HasSave == true) SaveProgress(); }
         void OnApplicationQuit() { if (State?.HasSave == true) SaveProgress(); }
 
+        /// <summary>이스터에그: 수박게임 오버레이를 띄운다.</summary>
         public void OpenSuika()
         {
             if (_miniGame != null) return;

@@ -49,7 +49,16 @@ namespace TteokBangatgan.Phone
         public string color = "#888888";
         public string initial;
         public int affinity;
+        /// <summary>히로인 정보 앱에 그대로 표시하는 프로필 항목. 값이 비어 있으면 빈칸으로 둔다.</summary>
+        public List<ProfileEntry> profile = new List<ProfileEntry>();
         public List<ActivityData> weekendActivities = new List<ActivityData>();
+    }
+
+    [Serializable]
+    public class ProfileEntry
+    {
+        public string label;
+        public string value;
     }
 
     [Serializable]

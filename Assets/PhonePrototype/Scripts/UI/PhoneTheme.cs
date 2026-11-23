@@ -29,6 +29,8 @@ namespace TteokBangatgan.Phone
         public static readonly Color ToastBg     = Hex("#4C3023");
 
         public static readonly Color MutedRed = Hex("#A55450");
+        // DDUKDDUK ShopTheme 팔레트의 GrayPaper. 비어 있거나 잠긴 칸에 사용한다.
+        public static readonly Color GrayPaper = Hex("#D3D2CB");
         static Font _font;
 
         public static Color Hex(string hex)
